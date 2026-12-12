@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.24.14 — unreleased
+
+- **`worklog close` refuses a parent with open children.** Closing (done or cancelled) an item whose children, or deeper descendants, are still `todo`, `in_progress`, or `blocked` exits non-zero, writes nothing, and lists each open descendant with its id, status, and title. `--force` closes it anyway; the children stay open and keep their parent link. `sync` passes `--force` when it mirrors a ticket the tracker already closed, so a remote close never turns into permanent drift.
+
 ## 0.24.13 — 2026-11-10
 
 - **Installed scripts live in `bin/wiki-ticket/`, not `bin/`.** `worklog init` copies the CLI there, so a repo that already uses `bin/` for its own tools no longer picks up `fold.py`, `ulid.py`, `ia.py`, and the rest as siblings or as `PATH` commands. The command is `bin/wiki-ticket/worklog`. Re-run `/worklog:init` to upgrade: it re-copies the scripts and removes a `bin/<name>` left from 0.24.12 only when that file is still the stock script. A `bin/` file the repo owns is left alone, and `bin/` is removed only when nothing else is in it. `worklog uninstall` removes `bin/wiki-ticket/` and those same stock leftovers.

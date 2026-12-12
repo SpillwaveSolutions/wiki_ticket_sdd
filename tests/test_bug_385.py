@@ -124,6 +124,24 @@ class TestClosedOnRemote(Sandbox):
         self.assertNotIn("closed on remote, still open in the log", out2)
         self.assertTrue(self.fake_state_obj()["tickets"][key]["closed"])
 
+    def test_remote_closed_parent_closes_locally_despite_open_child(self):
+        """The close guard must not strand a parent whose ticket the tracker
+        already closed: refusing would only leave permanent drift."""
+        parent = self.wl("add", "Epic closed on GitHub", "--level", "epic",
+                         "--kind", "feature").strip()
+        child = self.wl("add", "Still in flight", "--parent", parent).strip()
+        self.sync("--push-only")
+        key = self.show(parent)["external"]["key"]
+        state = self.fake_state_obj()
+        state["tickets"][key]["closed"] = True
+        state["tickets"][key]["rev"] = "2031-01-01T00:00:00.000000Z"
+        self.write_fake(state)
+
+        out = self.sync("--push-only")
+        self.assertNotIn("could not close locally", out)
+        self.assertEqual(self.show(parent)["status"], "done")
+        self.assertEqual(self.show(child)["status"], "todo")
+
     def test_dry_run_does_not_close_and_names_the_repair(self):
         iid = self.wl("add", "Still open here", "--priority", "P1").strip()
         self.sync("--push-only")

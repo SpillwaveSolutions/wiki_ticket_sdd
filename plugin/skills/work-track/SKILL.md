@@ -49,7 +49,11 @@ something else) MUST be recorded BEFORE doing the work:
     bin/wiki-ticket/worklog update <ulid> [--status todo|in_progress|blocked] \
         [--kind feature|bug|ops|triage] [--milestone v0.6.0] \
         [--priority P0-P3] [--add-label a] [--del-label b]
-    bin/wiki-ticket/worklog close <ulid> --status done|cancelled [--resolution "..."]
+    bin/wiki-ticket/worklog close <ulid> --status done|cancelled [--resolution "..."] [--force]
+
+A parent with open children is refused and the open ones are listed.
+Close or cancel the children first; `--force` is for a deliberate close
+that leaves them open.
 
 After closing items, run the ticket-sync skill so linked tickets close
 remotely too.
