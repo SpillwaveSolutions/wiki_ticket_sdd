@@ -5,8 +5,10 @@ The renderer must be byte-deterministic: the pre-commit freshness check
 regenerates and diffs, so any nondeterminism (wall-clock timestamps, dict
 order) makes every commit fail.
 """
+import json
 import os
 import sys
+import tempfile
 import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "bin", "wiki-ticket"))
@@ -255,6 +257,77 @@ class TestMilestones(unittest.TestCase):
                                        "priority": "P2"}),
         ])])
         self.assertNotIn("## Milestones", out)
+
+
+class TestArchivedPrerequisites(unittest.TestCase):
+    """A prerequisite compacted out into archive.jsonl still resolves."""
+
+    WAITER = ev(2, "WAITER", "create", set={"level": "task", "kind": "feature",
+                                            "title": "Waiting", "status": "todo",
+                                            "priority": "P2",
+                                            "depends_on": ["PREREQ0001"]})
+
+    def snapshot(self, n=1, status="done", **extra):
+        fields = {"level": "task", "kind": "feature", "title": "Shipped dep",
+                  "status": status, "priority": "P2"}
+        fields.update(extra)
+        return ev(n, "PREREQ0001", "snapshot", set=fields)
+
+    def test_without_archive_dependency_is_a_missing_blocker(self):
+        out = render([write_log([self.WAITER])], archive_paths=())
+        self.assertIn("| PREREQ00 (missing) |", out.split("## Later")[1])
+        self.assertIn("1 blocked", out)
+
+    def test_archived_done_prerequisite_unblocks(self):
+        out = render([write_log([self.WAITER])],
+                     archive_paths=[write_log([self.snapshot()])])
+        nxt = out.split("## Next")[1].split("## Later")[0]
+        self.assertIn("| WAITER | Waiting | task | P2 | todo | — |", nxt)
+        self.assertNotIn("PREREQ00", out)
+        self.assertIn("0 blocked", out)
+
+    def test_archived_cancelled_prerequisite_unblocks(self):
+        out = render([write_log([self.WAITER])],
+                     archive_paths=[write_log([self.snapshot(status="cancelled")])])
+        self.assertIn("0 blocked", out)
+
+    def test_reopen_after_archival_blocks_under_its_real_ref(self):
+        todo = write_log([self.WAITER,
+                          ev(3, "PREREQ0001", "reopen", set={"status": "todo"})])
+        archive = write_log([self.snapshot(external={
+            "system": "github", "key": "#77", "url": "https://example.test/77"})])
+        later = render([todo], archive_paths=[archive]).split("## Later")[1]
+        self.assertIn("| [#77](https://example.test/77) |", later)
+        self.assertNotIn("(missing)", later)
+
+    def test_archive_does_not_change_rows_or_source_hash(self):
+        todo = write_log([self.WAITER])
+        with_arch = render([todo], archive_paths=[write_log([self.snapshot()])])
+        without = render([todo], archive_paths=())
+        h = lambda s: s.split("source_hash: ")[1].split("\n")[0]  # noqa: E731
+        self.assertEqual(h(with_arch), h(without))
+        self.assertNotIn("Shipped dep", with_arch)
+
+    def test_named_archive_that_does_not_exist_is_ignored(self):
+        out = render([write_log([self.WAITER])],
+                     archive_paths=[os.path.join(tempfile.mkdtemp(), "archive.jsonl")])
+        self.assertIn("PREREQ00 (missing)", out)
+
+    def test_default_paths_read_the_work_archive(self):
+        root = tempfile.mkdtemp()
+        os.makedirs(os.path.join(root, ".work"))
+        for name, events in (("todo.jsonl", [self.WAITER]), ("done.jsonl", []),
+                             ("archive.jsonl", [self.snapshot()])):
+            with open(os.path.join(root, ".work", name), "w") as fh:
+                fh.writelines(json.dumps(e) + "\n" for e in events)
+        cwd = os.getcwd()
+        os.chdir(root)
+        try:
+            out = render()
+        finally:
+            os.chdir(cwd)
+        self.assertIn("0 blocked", out)
+        self.assertNotIn("(missing)", out)
 
 
 class TestEmptyLog(unittest.TestCase):

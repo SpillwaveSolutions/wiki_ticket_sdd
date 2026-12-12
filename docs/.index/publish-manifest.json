@@ -45,7 +45,7 @@
    "frozen": false,
    "page_name": "Index-Traceability",
    "render": "as-is",
-   "render_hash": "a052a5f677bd",
+   "render_hash": "7c5922a2495b",
    "source": "docs/.index/rendered/traceability.md",
    "title": "Traceability Index",
    "truth_state": "current",
@@ -5042,6 +5042,16 @@
    "wiki_key": "item/01M9NJ7M9W330DZHR5YAP28VY0"
   },
   {
+   "frozen": false,
+   "page_name": "Ticket-01M9NJ8H7NNGDQM4VBQ9PQSECZ",
+   "render": "as-is",
+   "render_hash": "0d06fc3a5599",
+   "source": "docs/.index/rendered/tickets/01M9NJ8H7NNGDQM4VBQ9PQSECZ.md",
+   "title": "Roadmap resolves archived prerequisites instead of reporting them as unknown open blockers",
+   "truth_state": "done",
+   "wiki_key": "item/01M9NJ8H7NNGDQM4VBQ9PQSECZ"
+  },
+  {
    "banner": "> **Current** \u2014 this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "ADR-0001-event-log-fold-union-merge",
@@ -5942,11 +5952,11 @@
    "wiki_key": "plugin-guide"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version; regenerated at 2026-12-12T16:44:01Z. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** \u2014 this is the living version; regenerated at 2026-12-12T17:04:43Z. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "Roadmap",
    "render": "doc+banner",
-   "render_hash": "e2836e131be3",
+   "render_hash": "a31a03f2a07c",
    "source": "docs/roadmap.md",
    "source_hash": "43328138afbd",
    "title": "Roadmap",

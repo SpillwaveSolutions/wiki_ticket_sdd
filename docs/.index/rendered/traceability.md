@@ -2,6 +2,9 @@
 
 _The evidence chain: plan → item → ticket → code → release, forward and backward. Generated from `docs/.index/_graph.json`; do not edit._
 
+### Roadmap resolves archived prerequisites instead of reporting them as unknown open blockers
+`01M9NJ8H7NNGDQM4VBQ9PQSECZ` · status: done
+
 ### Refuse closing a parent item while its children are open
 `01M9NJ7M9W330DZHR5YAP28VY0` · status: in_progress
 
