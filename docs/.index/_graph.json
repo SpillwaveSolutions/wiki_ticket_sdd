@@ -7919,6 +7919,11 @@
    "status": "todo",
    "title": "Install the CLI under bin/wiki-ticket"
   },
+  "item/01M9NJ8H7NNGDQM4VBQ9PQSECZ": {
+   "doc_type": "item",
+   "status": "done",
+   "title": "Roadmap resolves archived prerequisites instead of reporting them as unknown open blockers"
+  },
   "plan/2026-07-17_worklog-core_plan": {
    "doc_type": "plan",
    "source": "docs/plans/2026-07-17_worklog-core_plan.md",

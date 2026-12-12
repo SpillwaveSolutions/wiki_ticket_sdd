@@ -20,6 +20,9 @@ import ulid
 from fold import fold, CLOSED_STATUSES, OPEN_STATUSES
 
 PATHS = (".work/todo.jsonl", ".work/done.jsonl")
+# Consulted only to resolve depends_on targets: the roadmap's rows, counts and
+# source_hash stay a pure function of PATHS.
+ARCHIVE_PATHS = (".work/archive.jsonl",)
 KINDS = ("feature", "bug", "ops", "triage")  # fixed order: deterministic mix
 # ponytail: paths hardcoded to spec defaults; parse .work/config.yml when
 # someone actually changes paths: (stdlib has no yaml).
@@ -78,12 +81,29 @@ def ref(item):
     return item["id"][:8]
 
 
+def prerequisite_index(paths, archive_paths, items):
+    """Items to resolve depends_on against: the fold plus the archive.
+
+    Compaction evicts old closed snapshots from done.jsonl into the archive,
+    so a shipped prerequisite can vanish from `items` while open work still
+    names it. Folding all files together (not archive alone) keeps a reopen
+    logged after archival winning over the archived snapshot.
+    """
+    if not any(os.path.exists(p) for p in archive_paths):
+        return items
+    return fold(list(paths) + list(archive_paths)).items
+
+
 def open_blockers(item, items):
     out = []
     for dep in item.get("depends_on") or []:
         blocker = items.get(dep)
-        if blocker is None or blocker.get("status") not in CLOSED_STATUSES:
-            out.append(ref(blocker) if blocker else dep[:8])
+        if blocker is not None and blocker.get("_orphan"):
+            blocker = None
+        if blocker is None:
+            out.append(f"{dep[:8]} (missing)")
+        elif blocker.get("status") not in CLOSED_STATUSES:
+            out.append(ref(blocker))
     return out
 
 
@@ -130,12 +150,16 @@ def row(i, items):
 VIZ_ALL = ("deps", "hierarchy", "gantt")
 
 
-def render(paths=PATHS, viz="deps,hierarchy"):
+def render(paths=PATHS, viz="deps,hierarchy", archive_paths=None):
     # Default MUST match cmd_roadmap_render's --viz default: the pre-commit
     # freshness gate diffs bare `python3 bin/wiki-ticket/render_roadmap.py` output against
     # the file worklog wrote.
     r = fold(paths)
     items = r.items
+    if archive_paths is None:
+        # A caller rendering other files gets no archive unless it names one.
+        archive_paths = ARCHIVE_PATHS if tuple(paths) == PATHS else ()
+    prereqs = prerequisite_index(paths, archive_paths, items)
 
     src = json.dumps(sorted(items.values(), key=lambda i: i["id"]),
                      sort_keys=True, separators=(",", ":"))
@@ -158,7 +182,7 @@ def render(paths=PATHS, viz="deps,hierarchy"):
 
     open_non_epic = [i for i in r.open_items() if i.get("level") != "epic"]
     blocked = [i for i in open_non_epic
-               if i.get("status") == "blocked" or open_blockers(i, items)]
+               if i.get("status") == "blocked" or open_blockers(i, prereqs)]
     epics_in_flight = {root_epic_id(i["id"], items) for i in open_non_epic} - {None}
     triage = sorted((i for i in r.open_items() if i.get("kind") == "triage"),
                     key=lambda i: i["id"])
@@ -195,7 +219,7 @@ def render(paths=PATHS, viz="deps,hierarchy"):
     ]
 
     for sec in ("Now", "Next", "Later"):
-        bucket = [i for i in open_non_epic if section(i, items) == sec]
+        bucket = [i for i in open_non_epic if section(i, prereqs) == sec]
         lines += ["", f"## {sec}"]
         if not bucket:
             lines += ["", "_Nothing here._"]
@@ -228,7 +252,7 @@ def render(paths=PATHS, viz="deps,hierarchy"):
             lines += ["", "| # | Item | Type | Priority | Status | Blocked by |",
                       "|---|---|---|---|---|---|"]
             for i in sorted(groups[eid], key=lambda x: (x.get("priority", "P9"), x["id"])):
-                lines.append(row(i, items))
+                lines.append(row(i, prereqs))
 
     if triage:
         lines += ["", "## Needs classification", ""]
@@ -246,7 +270,7 @@ def render(paths=PATHS, viz="deps,hierarchy"):
                       "| # | Item | Type | Priority | Status | Blocked by |",
                       "|---|---|---|---|---|---|"]
             for i in sorted(by_ms[ms], key=lambda x: (x.get("priority", "P9"), x["id"])):
-                lines.append(row(i, items))
+                lines.append(row(i, prereqs))
 
     attention = []
     for iid, c in r.conflicts():

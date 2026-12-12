@@ -2,6 +2,9 @@
 
 _The evidence chain: plan → item → ticket → code → release, forward and backward. Generated from `docs/.index/_graph.json`; do not edit._
 
+### Roadmap resolves archived prerequisites instead of reporting them as unknown open blockers
+`01M9NJ8H7NNGDQM4VBQ9PQSECZ` · status: done
+
 ### Install the CLI under bin/wiki-ticket
 `01M73MV8GGW2N7Z8J71NGMQXDJ` · status: todo
 

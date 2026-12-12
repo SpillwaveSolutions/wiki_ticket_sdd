@@ -107,6 +107,25 @@ class TestAgeEviction(RetentionBase):
         self.assertIn("BAD", done_ids)
 
 
+class TestArchivedPrerequisiteInRoadmap(RetentionBase):
+    """Compaction archives a shipped prerequisite; the roadmap still resolves it."""
+
+    def test_archived_prerequisite_does_not_block(self):
+        from render_roadmap import render
+        waiter = self.seed_open("WAITER")
+        waiter["set"].update({"priority": "P2", "depends_on": ["OLDDEP"]})
+        write_log(self.todo, [waiter])
+        write_log(self.done, [self.seed_closed_snapshot("OLDDEP", iso_days_ago(400))])
+        self.compact()
+        self.assertIn("OLDDEP", {e.get("item") for e in read_events(self.archive)})
+        self.assertNotIn("OLDDEP", fold([self.todo, self.done]).items)
+        out = render([self.todo, self.done], archive_paths=[self.archive])
+        self.assertIn("0 blocked", out)
+        self.assertNotIn("OLDDEP", out)
+        stale = render([self.todo, self.done], archive_paths=())
+        self.assertIn("OLDDEP (missing)", stale)
+
+
 class TestFifoCap(RetentionBase):
     def test_cap_archives_oldest_parseable_first(self):
         cfg = os.path.join(self.work, "config.yml")
