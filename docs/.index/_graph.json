@@ -7921,7 +7921,7 @@
   },
   "item/01M9NJ76VPRRDQHHP9TTBQ394S": {
    "doc_type": "item",
-   "status": "in_progress",
+   "status": "done",
    "title": "Nightly compaction fails at commit on doc metadata drift (56 runs since Oct 17)"
   },
   "plan/2026-07-17_worklog-core_plan": {
