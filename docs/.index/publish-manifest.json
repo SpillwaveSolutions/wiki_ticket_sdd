@@ -1,5 +1,5 @@
 {
- "git_hash": "e291370",
+ "git_hash": "daa9a04",
  "pages": [
   {
    "frozen": false,
@@ -45,7 +45,7 @@
    "frozen": false,
    "page_name": "Index-Traceability",
    "render": "as-is",
-   "render_hash": "f8902cb5c1ab",
+   "render_hash": "a052a5f677bd",
    "source": "docs/.index/rendered/traceability.md",
    "title": "Traceability Index",
    "truth_state": "current",
@@ -5032,6 +5032,16 @@
    "wiki_key": "item/01M73MV8GGW2N7Z8J71NGMQXDJ"
   },
   {
+   "frozen": false,
+   "page_name": "Ticket-01M9NJ7M9W330DZHR5YAP28VY0",
+   "render": "as-is",
+   "render_hash": "6e73b947e295",
+   "source": "docs/.index/rendered/tickets/01M9NJ7M9W330DZHR5YAP28VY0.md",
+   "title": "Refuse closing a parent item while its children are open",
+   "truth_state": "in-progress",
+   "wiki_key": "item/01M9NJ7M9W330DZHR5YAP28VY0"
+  },
+  {
    "banner": "> **Current** \u2014 this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "ADR-0001-event-log-fold-union-merge",
@@ -5168,9 +5178,9 @@
    "frozen": false,
    "page_name": "CLI-Reference",
    "render": "doc+banner",
-   "render_hash": "e074af658c70",
+   "render_hash": "7bda34c756ec",
    "source": "docs/user_guide/cli-reference.md",
-   "source_hash": "19278d154775",
+   "source_hash": "0386de07caf4",
    "title": "WikiTicket SDD \u2014 CLI Reference",
    "truth_state": "current",
    "wiki_key": "cli-reference"
@@ -5932,13 +5942,13 @@
    "wiki_key": "plugin-guide"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version; regenerated at 2026-11-10T21:11:56Z. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** \u2014 this is the living version; regenerated at 2026-12-12T16:44:01Z. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "Roadmap",
    "render": "doc+banner",
-   "render_hash": "480057bbf4c2",
+   "render_hash": "e2836e131be3",
    "source": "docs/roadmap.md",
-   "source_hash": "e2a679ad96fb",
+   "source_hash": "43328138afbd",
    "title": "Roadmap",
    "truth_state": "current",
    "wiki_key": "roadmap"

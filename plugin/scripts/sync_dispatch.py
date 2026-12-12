@@ -1289,9 +1289,13 @@ class Dispatcher:
         if self.dry_run:
             return
         closed = []
+        # --force: the ticket is already closed on the tracker, so refusing
+        # over open children would only leave permanent drift. The children
+        # stay open locally and keep syncing on their own.
         for iid, key, title in self.remote_closed:
             if self.worklog("close", iid, "--resolution",
-                            "closed remotely (%s)" % key, fatal=False) is None:
+                            "closed remotely (%s)" % key, "--force",
+                            fatal=False) is None:
                 self.note("%s: remote %s is closed but could not close "
                           "locally — run `worklog close %s`"
                           % (iid[:8], key, iid))
