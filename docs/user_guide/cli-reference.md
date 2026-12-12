@@ -139,6 +139,12 @@ bin/wiki-ticket/worklog close 01J8X0M2QQ --status done --resolution "merged in P
 `--status` is `done` (default) or `cancelled`; `--resolution` is optional
 free text. Closing is just an event — nothing moves files at runtime.
 
+A parent whose children (or deeper descendants) are still open is refused:
+the command writes nothing and lists each open descendant's id, status, and
+title. Close or cancel them first, or pass `--force` to close the parent
+anyway — the children stay open and keep their parent link. `sync` uses
+`--force` when it mirrors a ticket the tracker already closed.
+
 ### reopen
 
 Reopen a closed item: moves it back to `todo` and drops the stale
