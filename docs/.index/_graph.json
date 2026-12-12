@@ -7919,6 +7919,11 @@
    "status": "todo",
    "title": "Install the CLI under bin/wiki-ticket"
   },
+  "item/01M9NJ7M9W330DZHR5YAP28VY0": {
+   "doc_type": "item",
+   "status": "in_progress",
+   "title": "Refuse closing a parent item while its children are open"
+  },
   "item/01M9NJ8H7NNGDQM4VBQ9PQSECZ": {
    "doc_type": "item",
    "status": "done",

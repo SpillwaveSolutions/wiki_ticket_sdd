@@ -292,8 +292,46 @@ def cmd_update(a):
     append(ev)
 
 
+def open_descendants(items, root):
+    """Open items anywhere under `root` in the parent tree, ordered by id.
+
+    Descendants, not just children: a legacy log can hold a closed child
+    over an open grandchild, and that work is just as hidden by the close.
+    `seen` guards against a parent cycle, which the fold does not reject."""
+    kids = {}
+    for it in items.values():
+        if it.get("parent"):
+            kids.setdefault(it["parent"], []).append(it)
+    out, seen, stack = [], {root}, [root]
+    while stack:
+        for it in kids.get(stack.pop(), []):
+            if it["id"] in seen:
+                continue
+            seen.add(it["id"])
+            stack.append(it["id"])
+            if it.get("status") in OPEN_STATUSES:
+                out.append(it)
+    return sorted(out, key=lambda i: i["id"])
+
+
 def cmd_close(a):
-    item = _resolve(a.item)
+    r = fold(PATHS)
+    item = _resolve(a.item, r)
+    # Closing a parent over open children makes the tree read as finished
+    # while work is still outstanding -- the next session or a handoff never
+    # sees it. Cancelled is guarded too: a dropped epic usually means its
+    # children should be closed or re-parented first, deliberately.
+    if not a.force:
+        kids = open_descendants(r.items, item["id"])
+        if kids:
+            lines = "\n".join(
+                f"  {k['id']}  [{k.get('status')}]  {k.get('title', '')}"
+                for k in kids)
+            sys.exit(
+                f"worklog: {item['id']} has {len(kids)} open "
+                f"child item{'s' if len(kids) != 1 else ''}:\n{lines}\n"
+                "Close or cancel them first, or pass --force to close the "
+                "parent anyway.")
     ev = base(item["id"], "close", a.actor)
     ev["set"] = {"status": a.status}
     if a.resolution:
@@ -1464,6 +1502,9 @@ c = sub.add_parser("close"); c.set_defaults(fn=cmd_close)
 c.add_argument("item")
 c.add_argument("--status", default="done", choices=["done", "cancelled"])
 c.add_argument("--resolution")
+c.add_argument("--force", action="store_true",
+               help="close even though child items are still open; they "
+                    "stay open and keep their parent link")
 
 ro = sub.add_parser("reopen"); ro.set_defaults(fn=cmd_reopen)
 ro.add_argument("item")

@@ -5,6 +5,9 @@ _The evidence chain: plan → item → ticket → code → release, forward and 
 ### Roadmap resolves archived prerequisites instead of reporting them as unknown open blockers
 `01M9NJ8H7NNGDQM4VBQ9PQSECZ` · status: done
 
+### Refuse closing a parent item while its children are open
+`01M9NJ7M9W330DZHR5YAP28VY0` · status: in_progress
+
 ### Install the CLI under bin/wiki-ticket
 `01M73MV8GGW2N7Z8J71NGMQXDJ` · status: todo
 
