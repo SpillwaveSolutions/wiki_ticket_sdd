@@ -1,5 +1,5 @@
 {
- "git_hash": "daa9a04",
+ "git_hash": "d0aa9ec",
  "pages": [
   {
    "frozen": false,
@@ -45,7 +45,7 @@
    "frozen": false,
    "page_name": "Index-Traceability",
    "render": "as-is",
-   "render_hash": "fc19827d2a92",
+   "render_hash": "b59509072d5a",
    "source": "docs/.index/rendered/traceability.md",
    "title": "Traceability Index",
    "truth_state": "current",
@@ -5045,10 +5045,10 @@
    "frozen": false,
    "page_name": "Ticket-01M9NJ7M9W330DZHR5YAP28VY0",
    "render": "as-is",
-   "render_hash": "6e73b947e295",
+   "render_hash": "d4e9f80473fa",
    "source": "docs/.index/rendered/tickets/01M9NJ7M9W330DZHR5YAP28VY0.md",
    "title": "Refuse closing a parent item while its children are open",
-   "truth_state": "in-progress",
+   "truth_state": "done",
    "wiki_key": "item/01M9NJ7M9W330DZHR5YAP28VY0"
   },
   {
@@ -5962,13 +5962,13 @@
    "wiki_key": "plugin-guide"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version; regenerated at 2026-12-12T17:04:43Z. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** \u2014 this is the living version; regenerated at 2026-12-12T18:44:58Z. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "Roadmap",
    "render": "doc+banner",
-   "render_hash": "a31a03f2a07c",
+   "render_hash": "a39ae504d127",
    "source": "docs/roadmap.md",
-   "source_hash": "43328138afbd",
+   "source_hash": "e2a679ad96fb",
    "title": "Roadmap",
    "truth_state": "current",
    "wiki_key": "roadmap"

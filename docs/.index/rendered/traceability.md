@@ -6,7 +6,7 @@ _The evidence chain: plan → item → ticket → code → release, forward and 
 `01M9NJ8H7NNGDQM4VBQ9PQSECZ` · status: done
 
 ### Refuse closing a parent item while its children are open
-`01M9NJ7M9W330DZHR5YAP28VY0` · status: in_progress
+`01M9NJ7M9W330DZHR5YAP28VY0` · status: done
 
 ### Nightly compaction fails at commit on doc metadata drift (56 runs since Oct 17)
 `01M9NJ76VPRRDQHHP9TTBQ394S` · status: done
