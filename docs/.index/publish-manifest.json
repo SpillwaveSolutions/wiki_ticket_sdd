@@ -1,5 +1,5 @@
 {
- "git_hash": "e291370",
+ "git_hash": "daa9a04",
  "pages": [
   {
    "frozen": false,
@@ -45,7 +45,7 @@
    "frozen": false,
    "page_name": "Index-Traceability",
    "render": "as-is",
-   "render_hash": "f8902cb5c1ab",
+   "render_hash": "c18b74d2e230",
    "source": "docs/.index/rendered/traceability.md",
    "title": "Traceability Index",
    "truth_state": "current",
@@ -5032,6 +5032,16 @@
    "wiki_key": "item/01M73MV8GGW2N7Z8J71NGMQXDJ"
   },
   {
+   "frozen": false,
+   "page_name": "Ticket-01M9NJ76VPRRDQHHP9TTBQ394S",
+   "render": "as-is",
+   "render_hash": "c269b185e74c",
+   "source": "docs/.index/rendered/tickets/01M9NJ76VPRRDQHHP9TTBQ394S.md",
+   "title": "Nightly compaction fails at commit on doc metadata drift (56 runs since Oct 17)",
+   "truth_state": "in-progress",
+   "wiki_key": "item/01M9NJ76VPRRDQHHP9TTBQ394S"
+  },
+  {
    "banner": "> **Current** \u2014 this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "ADR-0001-event-log-fold-union-merge",
@@ -5932,13 +5942,13 @@
    "wiki_key": "plugin-guide"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version; regenerated at 2026-11-10T21:11:56Z. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** \u2014 this is the living version; regenerated at 2026-12-12T16:43:49Z. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "Roadmap",
    "render": "doc+banner",
-   "render_hash": "480057bbf4c2",
+   "render_hash": "182a47ac8fd6",
    "source": "docs/roadmap.md",
-   "source_hash": "e2a679ad96fb",
+   "source_hash": "7d7590db6551",
    "title": "Roadmap",
    "truth_state": "current",
    "wiki_key": "roadmap"

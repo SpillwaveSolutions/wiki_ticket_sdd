@@ -2,6 +2,9 @@
 
 _The evidence chain: plan → item → ticket → code → release, forward and backward. Generated from `docs/.index/_graph.json`; do not edit._
 
+### Nightly compaction fails at commit on doc metadata drift (56 runs since Oct 17)
+`01M9NJ76VPRRDQHHP9TTBQ394S` · status: in_progress
+
 ### Install the CLI under bin/wiki-ticket
 `01M73MV8GGW2N7Z8J71NGMQXDJ` · status: todo
 

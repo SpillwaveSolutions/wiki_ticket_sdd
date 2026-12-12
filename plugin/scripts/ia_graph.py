@@ -47,7 +47,7 @@ def build_graph(records=None, items=None):
     if records is None:
         records = ia.build_records()
     if items is None:
-        items = fold((".work/todo.jsonl", ".work/done.jsonl")).items
+        items = fold(ia.LOG_PATHS).items
     nodes, edges = {}, set()
 
     def edge(frm, typ, to):
@@ -281,7 +281,7 @@ def trace_check(graph=None, items=None, strict=False):
     discovered mid-flight excuses the plan, not the evidence.
     """
     if items is None:
-        items = fold((".work/todo.jsonl", ".work/done.jsonl")).items
+        items = fold(ia.LOG_PATHS).items
     graph = graph or build_graph(items=items)
     out_edges = {}
     for e in graph["edges"]:
@@ -311,7 +311,7 @@ def ticket_body(ulid_, records=None, items=None):
     if records is None:
         records = ia.build_records()
     if items is None:
-        items = fold((".work/todo.jsonl", ".work/done.jsonl")).items
+        items = fold(ia.LOG_PATHS).items
     it = items.get(ulid_)
     if it is None:
         raise KeyError(ulid_)
