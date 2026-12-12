@@ -7924,6 +7924,11 @@
    "status": "done",
    "title": "Nightly compaction fails at commit on doc metadata drift (56 runs since Oct 17)"
   },
+  "item/01M9NJ7M9W330DZHR5YAP28VY0": {
+   "doc_type": "item",
+   "status": "in_progress",
+   "title": "Refuse closing a parent item while its children are open"
+  },
   "plan/2026-07-17_worklog-core_plan": {
    "doc_type": "plan",
    "source": "docs/plans/2026-07-17_worklog-core_plan.md",

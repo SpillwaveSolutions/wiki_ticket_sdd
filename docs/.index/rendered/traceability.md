@@ -2,6 +2,9 @@
 
 _The evidence chain: plan → item → ticket → code → release, forward and backward. Generated from `docs/.index/_graph.json`; do not edit._
 
+### Refuse closing a parent item while its children are open
+`01M9NJ7M9W330DZHR5YAP28VY0` · status: in_progress
+
 ### Nightly compaction fails at commit on doc metadata drift (56 runs since Oct 17)
 `01M9NJ76VPRRDQHHP9TTBQ394S` · status: done
 

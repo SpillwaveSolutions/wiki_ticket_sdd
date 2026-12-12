@@ -2,7 +2,7 @@
 wiki_key: roadmap
 doc_type: roadmap
 truth_state: current
-source_hash: b9d46ffa
+source_hash: 4840fd15
 generated_at: 2026-12-12T17:01:41Z
 git_hash: "16df24a"
 ---
@@ -14,11 +14,15 @@ git_hash: "16df24a"
 
 # Roadmap
 
-_0 epic(s) in flight, 1 open item(s), 0 blocked, 0 unclassified._
+_0 epic(s) in flight, 2 open item(s), 0 blocked, 0 unclassified._
 
 ## Now
 
-_Nothing here._
+### (no epic)
+
+| # | Item | Type | Priority | Status | Blocked by |
+|---|---|---|---|---|---|
+| 01M9NJ7M | Refuse closing a parent item while its children are open | story | P2 | in progress | — |
 
 ## Next
 
@@ -39,8 +43,11 @@ _Nothing here._
 ```mermaid
 graph TD
     01M73MV8GGW2N7Z8J71NGMQXDJ["📦 Install the CLI under bin/wiki"]
+    01M9NJ7M9W330DZHR5YAP28VY0["🐛 Refuse closing a parent item w"]
     classDef todo fill:#f4f4f4,stroke:#999999
     class 01M73MV8GGW2N7Z8J71NGMQXDJ todo
+    classDef in_progress fill:#d9f2d9,stroke:#2e7d32
+    class 01M9NJ7M9W330DZHR5YAP28VY0 in_progress
 ```
 
 ### Hierarchy
@@ -48,4 +55,5 @@ graph TD
 ```mermaid
 graph TD
     01M73MV8GGW2N7Z8J71NGMQXDJ["📦 Install the CLI under bin/wiki"]
+    01M9NJ7M9W330DZHR5YAP28VY0["🐛 Refuse closing a parent item w"]
 ```
