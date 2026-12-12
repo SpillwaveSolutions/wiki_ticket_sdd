@@ -45,7 +45,7 @@
    "frozen": false,
    "page_name": "Index-Traceability",
    "render": "as-is",
-   "render_hash": "7c5922a2495b",
+   "render_hash": "fc19827d2a92",
    "source": "docs/.index/rendered/traceability.md",
    "title": "Traceability Index",
    "truth_state": "current",
@@ -5030,6 +5030,16 @@
    "title": "Install the CLI under bin/wiki-ticket",
    "truth_state": "open",
    "wiki_key": "item/01M73MV8GGW2N7Z8J71NGMQXDJ"
+  },
+  {
+   "frozen": false,
+   "page_name": "Ticket-01M9NJ76VPRRDQHHP9TTBQ394S",
+   "render": "as-is",
+   "render_hash": "5fb1fc42ab5d",
+   "source": "docs/.index/rendered/tickets/01M9NJ76VPRRDQHHP9TTBQ394S.md",
+   "title": "Nightly compaction fails at commit on doc metadata drift (56 runs since Oct 17)",
+   "truth_state": "done",
+   "wiki_key": "item/01M9NJ76VPRRDQHHP9TTBQ394S"
   },
   {
    "frozen": false,

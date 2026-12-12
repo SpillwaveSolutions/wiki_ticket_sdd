@@ -91,6 +91,9 @@ jobs:
           python3 tests/test_bug_381.py
           python3 tests/test_bug_382.py
           python3 tests/test_bug_383.py
+          # Replays compact.yml through hooks/pre-commit after an eviction,
+          # so a nightly-only failure shows up on the PR that causes it.
+          python3 tests/test_bug_compact_ia_drift.py
           python3 plugin/tests/test_three_host_hooks.py
 
   coverage:

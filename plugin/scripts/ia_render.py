@@ -756,7 +756,7 @@ def build_aliases(records):
 def render_all():
     """-> ({filename: content}, manifest, aliases, graph)."""
     records = ia.build_records()
-    fr = fold((".work/todo.jsonl", ".work/done.jsonl"))
+    fr = fold(ia.LOG_PATHS)
     graph = ia_graph.build_graph(records, fr.items)
     fwd, back = ia_graph.build_adjacency(graph)
     rendered = {

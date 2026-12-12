@@ -8,6 +8,9 @@ _The evidence chain: plan → item → ticket → code → release, forward and 
 ### Refuse closing a parent item while its children are open
 `01M9NJ7M9W330DZHR5YAP28VY0` · status: in_progress
 
+### Nightly compaction fails at commit on doc metadata drift (56 runs since Oct 17)
+`01M9NJ76VPRRDQHHP9TTBQ394S` · status: done
+
 ### Install the CLI under bin/wiki-ticket
 `01M73MV8GGW2N7Z8J71NGMQXDJ` · status: todo
 

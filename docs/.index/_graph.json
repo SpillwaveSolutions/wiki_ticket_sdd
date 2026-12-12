@@ -7919,6 +7919,11 @@
    "status": "todo",
    "title": "Install the CLI under bin/wiki-ticket"
   },
+  "item/01M9NJ76VPRRDQHHP9TTBQ394S": {
+   "doc_type": "item",
+   "status": "done",
+   "title": "Nightly compaction fails at commit on doc metadata drift (56 runs since Oct 17)"
+  },
   "item/01M9NJ7M9W330DZHR5YAP28VY0": {
    "doc_type": "item",
    "status": "in_progress",
