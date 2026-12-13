@@ -1,8 +1,8 @@
 ---
-generated_at: 2026-12-13T01:20:00Z
-git_hash: "2f7e9fbcc4b2594a8bf1a5058492d9aa65024330"
+generated_at: 2026-12-13T01:19:56Z
+git_hash: "cf7aab6c7b9beff2c61f9efe338bf421de141a7e"
 branch: main
-tag: v0.24.13
+tag: v0.24.14
 roadmap: docs/roadmap.md
 wiki_key: design/current-code-walkthrough
 truth_state: current
