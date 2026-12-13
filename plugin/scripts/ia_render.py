@@ -118,7 +118,9 @@ def banner(rec, by_key):
     Wraps _banner_text so banner links get flavor-translated too: banners
     reach the reader through the MANIFEST, not through `rendered`, so the
     boundary in render_all() never sees them."""
-    return _links(_banner_text(rec, by_key))
+    # Live pages take this banner from the manifest. An em dash here is
+    # what wiki-plan publishes; the reader-facing line stays ASCII.
+    return _links(_banner_text(rec, by_key)).replace("\u2014", ":")
 
 
 PLAN_STATE = {"completed": "completed plan",

@@ -35,7 +35,11 @@ import ia  # noqa: E402
 
 # The citation forms that actually occur in this repo's design docs. Ranges
 # use an EN-DASH, not a hyphen -- a regex written for "-" matches nothing.
-_PATH = r"(?:bin|tests|hooks|plugin|schema|docs|adapters)/[\w./-]+"
+# Roots default to the folders this repo cites. A repo whose code lives
+# elsewhere (src/, e2e/, scripts/) sets doc_verify.citation_roots, or, with
+# no setting, the top-level folders git tracks are added to the default.
+DEFAULT_ROOTS = ("bin", "tests", "hooks", "plugin", "schema", "docs", "adapters")
+_PATH = r"(?:%s)/[\w./-]+" % "|".join(DEFAULT_ROOTS)
 _DASH = r"[–—-]"
 
 CITE_RANGE = re.compile(
@@ -161,9 +165,82 @@ def _at(sha, path, _cache={}):
     return _cache[key]
 
 
-def citations(text):
+def _configured_roots(config_path=".work/config.yml"):
+    """citation_roots under a doc_verify: block, or None when unset.
+
+    A comma-separated scalar, the same shape the rest of this tree uses for
+    a short list in config.yml. An explicit list replaces the default; it
+    does not union with it.
+    """
+    try:
+        with open(config_path, encoding="utf-8") as fh:
+            lines = fh.read().splitlines()
+    except OSError:
+        return None
+    inside = False
+    for raw in lines:
+        line = raw.split("#", 1)[0].rstrip()
+        if not line.strip():
+            continue
+        if not line[0].isspace():
+            inside = line.strip().startswith("doc_verify:")
+            continue
+        if not inside:
+            continue
+        m = re.match(r"\s+citation_roots\s*:\s*(.*)", line)
+        if not m:
+            continue
+        roots = [p.strip().strip("/") for p in m.group(1).split(",") if p.strip()]
+        return roots or None
+    return None
+
+
+def _tracked_top_dirs():
+    """Top-level directories git tracks at HEAD, or [] outside a repo."""
+    out = _git("ls-tree", "-d", "--name-only", "HEAD")
+    if not out:
+        return []
+    return [n.strip() for n in out.splitlines() if n.strip() and not n.startswith(".")]
+
+
+def citation_roots(config_path=".work/config.yml"):
+    """Folders a citation path may start with, default first."""
+    configured = _configured_roots(config_path)
+    if configured:
+        return tuple(configured)
+    roots = list(DEFAULT_ROOTS)
+    for name in _tracked_top_dirs():
+        if name not in roots:
+            roots.append(name)
+    return tuple(roots)
+
+
+def _patterns(roots):
+    path = r"(?:%s)/[\w./-]+" % "|".join(re.escape(r) for r in roots)
+    cite_range = re.compile(
+        r"(?P<path>%s)`?"
+        r"(?:\s*%s\s*(?P<symbol>[\w.]+)\(\))?"
+        r"[`,\s]*lines?\s+"
+        r"(?P<start>\d+)\s*%s\s*(?P<end>\d+)" % (path, _DASH, _DASH))
+    cite_one = re.compile(r"(?P<path>%s):(?P<line>\d+)" % path)
+    return cite_range, cite_one
+
+
+def looks_cited(text):
+    """True when the prose looks like it cites code and a 0-match is a miss.
+
+    A code fence, or a file:line that the path roots did not accept. A
+    document full of fences that matches nothing used to pass --strict.
+    """
+    if "```" in text:
+        return True
+    return bool(re.search(r"(?:^|[\s`(])[\w.@/-]+:\d+", text))
+
+
+def citations(text, roots=None):
     """-> list of {path, symbol, start, end}. Deduped; order preserved."""
     out, seen = [], set()
+    cite_range, cite_one = _patterns(roots or citation_roots())
 
     def add(path, symbol, start, end):
         k = (path, symbol, start, end)
@@ -172,12 +249,12 @@ def citations(text):
             out.append({"path": path, "symbol": symbol,
                         "start": int(start), "end": int(end)})
 
-    for m in CITE_RANGE.finditer(text):
+    for m in cite_range.finditer(text):
         add(m.group("path"), m.group("symbol"), m.group("start"), m.group("end"))
     for m in CITE_SYMBOL.finditer(text):
         path = "bin/%s.py" % m.group("module")
         add(path, m.group("symbol"), m.group("start"), m.group("end"))
-    for m in CITE_ONE.finditer(text):
+    for m in cite_one.finditer(text):
         add(m.group("path"), None, m.group("line"), m.group("line"))
     return out
 
@@ -298,7 +375,7 @@ def verify(records=None, strict=False, only=None):
     head = (_git("rev-parse", "HEAD") or "HEAD").strip()
     findings, summary = [], {"ok": 0, "fabricated": 0, "drift": 0,
                              "unstamped": 0, "unresolvable": 0, "docs": 0,
-                             "stale": 0}
+                             "stale": 0, "uncited": 0}
     for key in sorted(records):
         rec = records[key]
         src = rec.get("source")
@@ -308,6 +385,12 @@ def verify(records=None, strict=False, only=None):
             text = fh.read()
         cites = citations(text)
         if not cites:
+            if looks_cited(text):
+                summary["uncited"] += 1
+                findings.append({
+                    "doc": key, "source": src, "verdict": "uncited",
+                    "detail": "code fences or file:line text, and 0 citations "
+                              "matched; set doc_verify.citation_roots"})
             continue
         summary["docs"] += 1
         sha = rec.get("git_hash")
@@ -389,7 +472,7 @@ def report(findings, summary):
     for doc in sorted(by_doc):
         print(doc)
         for f in by_doc[doc]:
-            if f["verdict"] in ("unstamped", "unresolvable", "stale"):
+            if f["verdict"] in ("unstamped", "unresolvable", "stale", "uncited"):
                 print("  %-12s %s" % (f["verdict"].upper(), f["detail"]))
             else:
                 # Say which findings the gate will act on. Without this the
@@ -402,10 +485,11 @@ def report(findings, summary):
                          " [frozen record — reported, not gated]"
                          if frozen else ""))
     print("doc-verify: %d citation(s) ok, %d fabricated, %d drifted "
-          "across %d document(s); %d unstamped, %d unresolvable, %d stale"
+          "across %d document(s); %d unstamped, %d unresolvable, %d stale, "
+          "%d uncited"
           % (summary["ok"], summary["fabricated"], summary["drift"],
              summary["docs"], summary["unstamped"], summary["unresolvable"],
-             summary.get("stale", 0)))
+             summary.get("stale", 0), summary.get("uncited", 0)))
     stuck = len([f for f in findings if f["verdict"] == "fabricated"
                  and not f.get("editable")])
     if stuck:

@@ -43,7 +43,7 @@ legacy_sha() {
 for f in worklog fold.py ulid.py render_roadmap.py viz_mermaid.py plan_capture.py compact.py adr.py \
          ia.py ia_render.py ia_graph.py canonical.py sync_dispatch.py session.py \
          item_fields.py wiki_flavor.py changelog.py \
-         doc_verify.py provenance.py published.py triggers.py; do
+         doc_verify.py checkpoint.py provenance.py published.py triggers.py; do
   if [ -f "bin/$f" ]; then
     legacy=$(legacy_sha "$f")
     have=$(sha256sum "bin/$f" | awk '{print $1}')
@@ -58,7 +58,7 @@ done
 for f in bin/wiki-ticket/worklog bin/wiki-ticket/fold.py bin/wiki-ticket/ulid.py bin/wiki-ticket/render_roadmap.py bin/wiki-ticket/viz_mermaid.py bin/wiki-ticket/plan_capture.py bin/wiki-ticket/compact.py bin/wiki-ticket/adr.py \
          bin/wiki-ticket/ia.py bin/wiki-ticket/ia_render.py bin/wiki-ticket/ia_graph.py bin/wiki-ticket/canonical.py bin/wiki-ticket/sync_dispatch.py \
          bin/wiki-ticket/item_fields.py bin/wiki-ticket/wiki_flavor.py bin/wiki-ticket/changelog.py \
-         bin/wiki-ticket/session.py bin/wiki-ticket/doc_verify.py bin/wiki-ticket/provenance.py bin/wiki-ticket/published.py bin/wiki-ticket/triggers.py; do
+         bin/wiki-ticket/session.py bin/wiki-ticket/doc_verify.py bin/wiki-ticket/checkpoint.py bin/wiki-ticket/provenance.py bin/wiki-ticket/published.py bin/wiki-ticket/triggers.py; do
   if [ -f "$f" ]; then
     rm "$f"
     removed+=("$f")

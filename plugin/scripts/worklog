@@ -2,7 +2,7 @@
 """
 worklog -- CLI entry point. WORKLOG-SPEC section 12.
 
-Implemented: add, update, close, reopen, link, show, list, fold, plan-capture,
+Implemented: add, update, close, reopen, link, checkpoint, show, list, fold, plan-capture,
              roadmap-render, roadmap-snapshot, wiki-add, wiki-record, wiki-get, wiki-plan,
              triggers, compact,
              status (daily|weekly|timecard),
@@ -591,6 +591,39 @@ def cmd_list(a):
     if r.conflicts():
         print(f"\n{len(r.conflicts())} conflict(s) need attention: worklog show <id>",
               file=sys.stderr)
+
+
+def _claim_holder(item):
+    """Who may record the next action. The latest checkpoint's claim wins;
+    otherwise the item's owner. Empty means nobody else holds it."""
+    history = item.get("checkpoint_history") or []
+    if history:
+        holder = ((history[-1].get("claim") or {}).get("holder") or "").strip()
+        if holder:
+            return holder
+    return (item.get("owner") or "").strip()
+
+
+def cmd_checkpoint(a):
+    """Validate and append one checkpoint. A refusal writes nothing."""
+    import time as _time
+    import checkpoint
+    item = _resolve(a.item)
+    recorded_at = _time.strftime("%Y-%m-%dT%H:%M:%SZ", _time.gmtime())
+    try:
+        record = checkpoint.build(
+            a.next_action, a.blocker, a.url, a.sha,
+            a.baseline_revision, a.baseline_command, a.baseline_result,
+            a.baseline_detail, a.baseline_ran_at, a.blocker_link,
+            a.cleared_by, a.actor, recorded_at, _claim_holder(item))
+    except checkpoint.Refused as refused:
+        sys.exit(refused.args[0])
+    if "transcript" in record:
+        sys.exit("remove the secret")
+    ev = base(item["id"], "checkpoint", a.actor)
+    ev["set"] = record
+    append(ev)
+    print(item["id"])
 
 
 def cmd_show(a):
@@ -1604,6 +1637,28 @@ tr.add_argument("event", nargs="?", choices=list(triggers.EVENTS),
                 help="plan-capture | pr-open | pr-merge | release | status-report")
 
 l = sub.add_parser("list"); l.set_defaults(fn=cmd_list); l.add_argument("--all", action="store_true")
+ck = sub.add_parser(
+    "checkpoint",
+    description="Append a checkpoint to the item. Refuses two next actions, "
+                "a bare artifact number, a secret, or a blocker with no link, "
+                "and writes nothing when it refuses.")
+ck.set_defaults(fn=cmd_checkpoint)
+ck.add_argument("item")
+ck.add_argument("--url", required=True, help="absolute URL of the artifact")
+ck.add_argument("--sha", required=True, help="full revision of the artifact")
+ck.add_argument("--baseline-revision", required=True,
+                help="full revision that last ran the smoke check")
+ck.add_argument("--baseline-command", required=True)
+ck.add_argument("--baseline-result", required=True, choices=["green", "red"])
+ck.add_argument("--baseline-detail", default="")
+ck.add_argument("--baseline-ran-at", default=None)
+ck.add_argument("--next-action", action="append", default=None,
+                help="the one next action; repeat the flag and the write is refused")
+ck.add_argument("--blocker", action="append", default=None,
+                help="the one blocker, instead of a next action")
+ck.add_argument("--blocker-link", default="")
+ck.add_argument("--cleared-by", default="")
+
 s = sub.add_parser("show"); s.set_defaults(fn=cmd_show); s.add_argument("item")
 sub.add_parser("fold").set_defaults(fn=cmd_fold)
 
