@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.24.14 — unreleased
+## 0.24.14 — 2026-12-13
 
 - **`worklog checkpoint` validates and appends a checkpoint.** One next action or one blocker, a full artifact link and revision, and a baseline revision with its smoke check. Two next actions are refused with "name one next action or one blocker", a bare number such as "PR #5" with "give the full link", and a credential with "remove the secret". A refusal writes nothing. The fold appends the record to `checkpoint_history` with the time and the worker. The record has no transcript field. A blocker with no link is refused with "link the authoritative record". A next action by someone other than the claim holder is refused with "claim held by {holder}".
 
