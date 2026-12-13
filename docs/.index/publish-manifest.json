@@ -25,7 +25,7 @@
    "frozen": false,
    "page_name": "Index-Releases",
    "render": "as-is",
-   "render_hash": "671fe9ed1d51",
+   "render_hash": "34d2d6141546",
    "source": "docs/.index/rendered/releases.md",
    "title": "Releases Index",
    "truth_state": "current",
@@ -800,6 +800,16 @@
    "title": "Release v0.24.13",
    "truth_state": "shipped",
    "wiki_key": "release/v0.24.13"
+  },
+  {
+   "frozen": false,
+   "page_name": "Release-v0.24.14",
+   "render": "as-is",
+   "render_hash": "673a5d03d578",
+   "source": "docs/.index/rendered/releases/v0.24.14.md",
+   "title": "Release v0.24.14",
+   "truth_state": "shipped",
+   "wiki_key": "release/v0.24.14"
   },
   {
    "frozen": false,
@@ -5602,25 +5612,37 @@
    "wiki_key": "design/2026-09-19_v0.24.12-release"
   },
   {
-   "banner": "> **Current** : this is the living version; regenerated at 2026-09-21T00:00:00Z. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Snapshot** of release v0.24.13 (2026-11-10) : frozen record. The current version is [[Code-Walkthrough]].",
+   "frozen": true,
+   "page_name": "Design-Freeze-2026-11-10_v0.24.13-release",
+   "render": "doc+banner",
+   "render_hash": "cbc2bd6e79b6",
+   "source": "docs/designs/2026-11-10_v0.24.13-release.md",
+   "source_hash": "7237d1364d36",
+   "title": "Design freeze: v0.24.13",
+   "truth_state": "snapshot",
+   "wiki_key": "design/2026-11-10_v0.24.13-release"
+  },
+  {
+   "banner": "> **Current** : this is the living version; regenerated at 2026-12-13T01:20:00Z. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "Code-Walkthrough",
    "render": "doc+banner",
-   "render_hash": "5c1c3fcf7b3f",
+   "render_hash": "e33257de6d8f",
    "source": "docs/designs/current_code_walkthrough.md",
-   "source_hash": "4a90449fc8e8",
+   "source_hash": "f51aeae558bc",
    "title": "Worklog \u2014 Code Walkthrough",
    "truth_state": "current",
    "wiki_key": "design/current-code-walkthrough"
   },
   {
-   "banner": "> **Current** : this is the living version; regenerated at 2026-09-21T00:00:00Z. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version; regenerated at 2026-12-13T01:20:00Z. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "Design-Doc",
    "render": "doc+banner",
-   "render_hash": "3051025a44cc",
+   "render_hash": "ef4b2134920f",
    "source": "docs/designs/current_design_doc.md",
-   "source_hash": "c4b573575a94",
+   "source_hash": "cef6da16c08c",
    "title": "Worklog \u2014 Software Design Document",
    "truth_state": "current",
    "wiki_key": "design/current-design-doc"
@@ -6334,6 +6356,18 @@
    "wiki_key": "roadmap-snapshot/2026-11-10_v0.24.13-release"
   },
   {
+   "banner": "> **Snapshot** of release v0.24.14 (2026-12-13) : frozen record. The current version is [[Roadmap]].",
+   "frozen": true,
+   "page_name": "Roadmap-2026-12-13_v0.24.14-release",
+   "render": "doc+banner",
+   "render_hash": "a3e363e6e5c4",
+   "source": "docs/roadmap/2026-12-13_v0.24.14-release.md",
+   "source_hash": "e2a679ad96fb",
+   "title": "Roadmap",
+   "truth_state": "snapshot",
+   "wiki_key": "roadmap-snapshot/2026-12-13_v0.24.14-release"
+  },
+  {
    "banner": "> **Snapshot** (2026-07-18) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-07-18_v0.2-roadmap",
@@ -6491,7 +6525,7 @@
   }
  ],
  "sidebar": {
-  "render_hash": "784fa8a4fdbd",
+  "render_hash": "845639419208",
   "source": "docs/.index/rendered/_Sidebar.md"
  },
  "version": 1
