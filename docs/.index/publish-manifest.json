@@ -5062,11 +5062,11 @@
    "wiki_key": "item/01M9NJ8H7NNGDQM4VBQ9PQSECZ"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "ADR-0001-event-log-fold-union-merge",
    "render": "doc+banner",
-   "render_hash": "56e41dda130e",
+   "render_hash": "6666f00a3837",
    "source": "docs/adr/0001-event-log-fold-union-merge.md",
    "source_hash": "9eb454659dc8",
    "title": "Append-only event log with fold-derived state and git union merge",
@@ -5074,11 +5074,11 @@
    "wiki_key": "adr/0001-event-log-fold-union-merge"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "ADR-0002-skill-based-edges-typed-contract",
    "render": "doc+banner",
-   "render_hash": "ad888844ce61",
+   "render_hash": "fc45f6aa7b8a",
    "source": "docs/adr/0002-skill-based-edges-typed-contract.md",
    "source_hash": "f2522f4e78a3",
    "title": "Edge integration as skills, hardened by a typed adapter contract",
@@ -5086,11 +5086,11 @@
    "wiki_key": "adr/0002-skill-based-edges-typed-contract"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "ADR-0003-green-gates-merge",
    "render": "doc+banner",
-   "render_hash": "aa6f6efd1a26",
+   "render_hash": "e2fb3f0800b0",
    "source": "docs/adr/0003-green-gates-merge.md",
    "source_hash": "f5e70d59890b",
    "title": "PRs merge only when every quality gate is green",
@@ -5098,11 +5098,11 @@
    "wiki_key": "adr/0003-green-gates-merge"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "ADR-0004-clearing-a-dead-ticket-link-stays-a-huma",
    "render": "doc+banner",
-   "render_hash": "4d6984108d8c",
+   "render_hash": "99698840a5e3",
    "source": "docs/adr/0004-clearing-a-dead-ticket-link-stays-a-huma.md",
    "source_hash": "af0bea3969bb",
    "title": "Clearing a dead ticket link stays a human action",
@@ -5110,11 +5110,11 @@
    "wiki_key": "adr/0004-clearing-a-dead-ticket-link-stays-a-huma"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "ADR-0005-no-custom-merge-driver-for-the-event-log",
    "render": "doc+banner",
-   "render_hash": "291dd8c788ac",
+   "render_hash": "a0530ad19417",
    "source": "docs/adr/0005-no-custom-merge-driver-for-the-event-log.md",
    "source_hash": "3054488df384",
    "title": "No custom merge driver for the event log",
@@ -5122,11 +5122,11 @@
    "wiki_key": "adr/0005-no-custom-merge-driver-for-the-event-log"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "ADR-0006-resurrected-events-are-not-always-cosmet",
    "render": "doc+banner",
-   "render_hash": "c9f205dd1e3c",
+   "render_hash": "4dce8a4aaacc",
    "source": "docs/adr/0006-resurrected-events-are-not-always-cosmet.md",
    "source_hash": "fdf9f0fad373",
    "title": "Resurrected events are not always cosmetic",
@@ -5134,11 +5134,11 @@
    "wiki_key": "adr/0006-resurrected-events-are-not-always-cosmet"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "ADR-0007-the-compaction-watermark-is-per-item",
    "render": "doc+banner",
-   "render_hash": "caeb455e2909",
+   "render_hash": "ea9adb1f41f9",
    "source": "docs/adr/0007-the-compaction-watermark-is-per-item.md",
    "source_hash": "4268f119bc94",
    "title": "The compaction watermark is per item",
@@ -5146,11 +5146,11 @@
    "wiki_key": "adr/0007-the-compaction-watermark-is-per-item"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "ADR-0008-document-provenance-depends-on-merge-com",
    "render": "doc+banner",
-   "render_hash": "baf714186f33",
+   "render_hash": "d2827e544f30",
    "source": "docs/adr/0008-document-provenance-depends-on-merge-com.md",
    "source_hash": "1f169ad2797f",
    "title": "Document provenance depends on merge commits",
@@ -5158,11 +5158,11 @@
    "wiki_key": "adr/0008-document-provenance-depends-on-merge-com"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "ADR-0009-a-frozen-document-s-fabricated-citations",
    "render": "doc+banner",
-   "render_hash": "5ca99b5f8858",
+   "render_hash": "27ce3e3be7fb",
    "source": "docs/adr/0009-a-frozen-document-s-fabricated-citations.md",
    "source_hash": "7db6d740b237",
    "title": "A frozen document's fabricated citations are reported, never gated",
@@ -5170,11 +5170,11 @@
    "wiki_key": "adr/0009-a-frozen-document-s-fabricated-citations"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "ADR-0010-native-auto-merge-once-required-checks-e",
    "render": "doc+banner",
-   "render_hash": "f28f828c1e04",
+   "render_hash": "e17a484f9515",
    "source": "docs/adr/0010-native-auto-merge-once-required-checks-e.md",
    "source_hash": "38506d8507d4",
    "title": "Native auto-merge once required checks exist",
@@ -5182,11 +5182,11 @@
    "wiki_key": "adr/0010-native-auto-merge-once-required-checks-e"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "ADR-0011-bot-prs-land-through-the-merge-gate-with",
    "render": "doc+banner",
-   "render_hash": "fc37a2fad10d",
+   "render_hash": "1ad89745b5b6",
    "source": "docs/adr/0011-bot-prs-land-through-the-merge-gate-with.md",
    "source_hash": "580fea0cf55f",
    "title": "Bot PRs land through the merge gate with a PAT identity",
@@ -5194,11 +5194,11 @@
    "wiki_key": "adr/0011-bot-prs-land-through-the-merge-gate-with"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "CLI-Reference",
    "render": "doc+banner",
-   "render_hash": "7bda34c756ec",
+   "render_hash": "c0dd47ab1aad",
    "source": "docs/user_guide/cli-reference.md",
    "source_hash": "0386de07caf4",
    "title": "WikiTicket SDD \u2014 CLI Reference",
@@ -5206,11 +5206,11 @@
    "wiki_key": "cli-reference"
   },
   {
-   "banner": "> **Snapshot** of release v0.11.0 (2026-07-19) \u2014 frozen record. The current version is [[Code-Walkthrough]].",
+   "banner": "> **Snapshot** of release v0.11.0 (2026-07-19) : frozen record. The current version is [[Code-Walkthrough]].",
    "frozen": true,
    "page_name": "Code-Walkthrough-2026-07-19_v0.11.0-release",
    "render": "doc+banner",
-   "render_hash": "25c862e8b615",
+   "render_hash": "d9f6e0900382",
    "source": "docs/designs/2026-07-19_v0.11.0-release_code_walkthrough.md",
    "source_hash": "8e75a010fbb5",
    "title": "Worklog \u2014 Code Walkthrough",
@@ -5218,11 +5218,11 @@
    "wiki_key": "design/2026-07-19_v0.11.0-release-code-walkthrough"
   },
   {
-   "banner": "> **Snapshot** of release v0.11.0 (2026-07-19) \u2014 frozen record. The current version is [[Design-Doc]].",
+   "banner": "> **Snapshot** of release v0.11.0 (2026-07-19) : frozen record. The current version is [[Design-Doc]].",
    "frozen": true,
    "page_name": "Design-Doc-2026-07-19_v0.11.0-release",
    "render": "doc+banner",
-   "render_hash": "d1ef37e8dde5",
+   "render_hash": "283c69f29ce9",
    "source": "docs/designs/2026-07-19_v0.11.0-release_design_doc.md",
    "source_hash": "8dc18eeaa8da",
    "title": "Worklog \u2014 Software Design Document",
@@ -5230,11 +5230,11 @@
    "wiki_key": "design/2026-07-19_v0.11.0-release-design-doc"
   },
   {
-   "banner": "> **Snapshot** of release v0.12.0 (2026-07-21) \u2014 frozen record. The current version is [[Code-Walkthrough]].",
+   "banner": "> **Snapshot** of release v0.12.0 (2026-07-21) : frozen record. The current version is [[Code-Walkthrough]].",
    "frozen": true,
    "page_name": "Code-Walkthrough-2026-07-21_v0.12.0-release",
    "render": "doc+banner",
-   "render_hash": "c341ec3fc110",
+   "render_hash": "f1b914b839d5",
    "source": "docs/designs/2026-07-21_v0.12.0-release_code_walkthrough.md",
    "source_hash": "ce829d025b28",
    "title": "Worklog \u2014 Code Walkthrough",
@@ -5242,11 +5242,11 @@
    "wiki_key": "design/2026-07-21_v0.12.0-release-code-walkthrough"
   },
   {
-   "banner": "> **Snapshot** of release v0.12.0 (2026-07-21) \u2014 frozen record. The current version is [[Design-Doc]].",
+   "banner": "> **Snapshot** of release v0.12.0 (2026-07-21) : frozen record. The current version is [[Design-Doc]].",
    "frozen": true,
    "page_name": "Design-Doc-2026-07-21_v0.12.0-release",
    "render": "doc+banner",
-   "render_hash": "0e9137fca3ad",
+   "render_hash": "4c8ee492f31f",
    "source": "docs/designs/2026-07-21_v0.12.0-release_design_doc.md",
    "source_hash": "88ffb63da508",
    "title": "Worklog \u2014 Software Design Document",
@@ -5254,11 +5254,11 @@
    "wiki_key": "design/2026-07-21_v0.12.0-release-design-doc"
   },
   {
-   "banner": "> **Snapshot** of release v0.12.1 (2026-07-21) \u2014 frozen record. The current version is [[Code-Walkthrough]].",
+   "banner": "> **Snapshot** of release v0.12.1 (2026-07-21) : frozen record. The current version is [[Code-Walkthrough]].",
    "frozen": true,
    "page_name": "Code-Walkthrough-2026-07-21_v0.12.1-release",
    "render": "doc+banner",
-   "render_hash": "9afe2b8c051d",
+   "render_hash": "28dcb0f0078b",
    "source": "docs/designs/2026-07-21_v0.12.1-release_code_walkthrough.md",
    "source_hash": "16e02a81ea06",
    "title": "Worklog \u2014 Code Walkthrough",
@@ -5266,11 +5266,11 @@
    "wiki_key": "design/2026-07-21_v0.12.1-release-code-walkthrough"
   },
   {
-   "banner": "> **Snapshot** of release v0.12.1 (2026-07-21) \u2014 frozen record. The current version is [[Design-Doc]].",
+   "banner": "> **Snapshot** of release v0.12.1 (2026-07-21) : frozen record. The current version is [[Design-Doc]].",
    "frozen": true,
    "page_name": "Design-Doc-2026-07-21_v0.12.1-release",
    "render": "doc+banner",
-   "render_hash": "7c8e7d1a453f",
+   "render_hash": "a244f55cc0dd",
    "source": "docs/designs/2026-07-21_v0.12.1-release_design_doc.md",
    "source_hash": "b5e4b7620d43",
    "title": "Worklog \u2014 Software Design Document",
@@ -5278,11 +5278,11 @@
    "wiki_key": "design/2026-07-21_v0.12.1-release-design-doc"
   },
   {
-   "banner": "> **Snapshot** of release v0.13.0 (2026-07-23) \u2014 frozen record. The current version is [[Code-Walkthrough]].",
+   "banner": "> **Snapshot** of release v0.13.0 (2026-07-23) : frozen record. The current version is [[Code-Walkthrough]].",
    "frozen": true,
    "page_name": "Code-Walkthrough-2026-07-23_v0.13.0-release",
    "render": "doc+banner",
-   "render_hash": "bcce22e6357f",
+   "render_hash": "746daf0aa5dd",
    "source": "docs/designs/2026-07-23_v0.13.0-release_code_walkthrough.md",
    "source_hash": "b6dbb0e211ce",
    "title": "Worklog \u2014 Code Walkthrough",
@@ -5290,11 +5290,11 @@
    "wiki_key": "design/2026-07-23_v0.13.0-release-code-walkthrough"
   },
   {
-   "banner": "> **Snapshot** of release v0.13.0 (2026-07-23) \u2014 frozen record. The current version is [[Design-Doc]].",
+   "banner": "> **Snapshot** of release v0.13.0 (2026-07-23) : frozen record. The current version is [[Design-Doc]].",
    "frozen": true,
    "page_name": "Design-Doc-2026-07-23_v0.13.0-release",
    "render": "doc+banner",
-   "render_hash": "cc0d30285e6b",
+   "render_hash": "c9daf2a9e5d1",
    "source": "docs/designs/2026-07-23_v0.13.0-release_design_doc.md",
    "source_hash": "4242e913d92b",
    "title": "Worklog \u2014 Software Design Document",
@@ -5302,11 +5302,11 @@
    "wiki_key": "design/2026-07-23_v0.13.0-release-design-doc"
   },
   {
-   "banner": "> **Snapshot** of release v0.14.0 (2026-07-24) \u2014 frozen record. The current version is [[Code-Walkthrough]].",
+   "banner": "> **Snapshot** of release v0.14.0 (2026-07-24) : frozen record. The current version is [[Code-Walkthrough]].",
    "frozen": true,
    "page_name": "Code-Walkthrough-2026-07-24_v0.14.0-release",
    "render": "doc+banner",
-   "render_hash": "56f828a0919e",
+   "render_hash": "de35cf310e07",
    "source": "docs/designs/2026-07-24_v0.14.0-release_code_walkthrough.md",
    "source_hash": "1760b94f809a",
    "title": "Worklog \u2014 Code Walkthrough",
@@ -5314,11 +5314,11 @@
    "wiki_key": "design/2026-07-24_v0.14.0-release-code-walkthrough"
   },
   {
-   "banner": "> **Snapshot** of release v0.14.0 (2026-07-24) \u2014 frozen record. The current version is [[Design-Doc]].",
+   "banner": "> **Snapshot** of release v0.14.0 (2026-07-24) : frozen record. The current version is [[Design-Doc]].",
    "frozen": true,
    "page_name": "Design-Doc-2026-07-24_v0.14.0-release",
    "render": "doc+banner",
-   "render_hash": "b626972b8dcf",
+   "render_hash": "55c2264791c5",
    "source": "docs/designs/2026-07-24_v0.14.0-release_design_doc.md",
    "source_hash": "f502b6f85fb9",
    "title": "Worklog \u2014 Software Design Document",
@@ -5326,11 +5326,11 @@
    "wiki_key": "design/2026-07-24_v0.14.0-release-design-doc"
   },
   {
-   "banner": "> **Snapshot** of release v0.15.0 (2026-07-25) \u2014 frozen record. The current version is [[Code-Walkthrough]].",
+   "banner": "> **Snapshot** of release v0.15.0 (2026-07-25) : frozen record. The current version is [[Code-Walkthrough]].",
    "frozen": true,
    "page_name": "Code-Walkthrough-2026-07-25_v0.15.0-release",
    "render": "doc+banner",
-   "render_hash": "ffd5d7404988",
+   "render_hash": "78f06c2f8b09",
    "source": "docs/designs/2026-07-25_v0.15.0-release_code_walkthrough.md",
    "source_hash": "b58b8c36ce5e",
    "title": "Worklog \u2014 Code Walkthrough",
@@ -5338,11 +5338,11 @@
    "wiki_key": "design/2026-07-25_v0.15.0-release-code-walkthrough"
   },
   {
-   "banner": "> **Snapshot** of release v0.15.0 (2026-07-25) \u2014 frozen record. The current version is [[Design-Doc]].",
+   "banner": "> **Snapshot** of release v0.15.0 (2026-07-25) : frozen record. The current version is [[Design-Doc]].",
    "frozen": true,
    "page_name": "Design-Doc-2026-07-25_v0.15.0-release",
    "render": "doc+banner",
-   "render_hash": "f0adfd3dcd70",
+   "render_hash": "79174c9a770b",
    "source": "docs/designs/2026-07-25_v0.15.0-release_design_doc.md",
    "source_hash": "913717c1a883",
    "title": "Worklog \u2014 Software Design Document",
@@ -5350,11 +5350,11 @@
    "wiki_key": "design/2026-07-25_v0.15.0-release-design-doc"
   },
   {
-   "banner": "> **Snapshot** of release v0.16.0 (2026-07-26) \u2014 frozen record. The current version is [[Code-Walkthrough]].",
+   "banner": "> **Snapshot** of release v0.16.0 (2026-07-26) : frozen record. The current version is [[Code-Walkthrough]].",
    "frozen": true,
    "page_name": "Code-Walkthrough-2026-07-26_v0.16.0-release",
    "render": "doc+banner",
-   "render_hash": "d983f027fda9",
+   "render_hash": "20b1250acd74",
    "source": "docs/designs/2026-07-26_v0.16.0-release_code_walkthrough.md",
    "source_hash": "370cff6cad57",
    "title": "Worklog \u2014 Code Walkthrough",
@@ -5362,11 +5362,11 @@
    "wiki_key": "design/2026-07-26_v0.16.0-release-code-walkthrough"
   },
   {
-   "banner": "> **Snapshot** of release v0.16.0 (2026-07-26) \u2014 frozen record. The current version is [[Design-Doc]].",
+   "banner": "> **Snapshot** of release v0.16.0 (2026-07-26) : frozen record. The current version is [[Design-Doc]].",
    "frozen": true,
    "page_name": "Design-Doc-2026-07-26_v0.16.0-release",
    "render": "doc+banner",
-   "render_hash": "5c93587f0269",
+   "render_hash": "462cbd705b4d",
    "source": "docs/designs/2026-07-26_v0.16.0-release_design_doc.md",
    "source_hash": "0bf92b9558b0",
    "title": "Worklog \u2014 Software Design Document",
@@ -5374,11 +5374,11 @@
    "wiki_key": "design/2026-07-26_v0.16.0-release-design-doc"
   },
   {
-   "banner": "> **Snapshot** of release v0.17.0 (2026-07-27) \u2014 frozen record. The current version is [[Code-Walkthrough]].",
+   "banner": "> **Snapshot** of release v0.17.0 (2026-07-27) : frozen record. The current version is [[Code-Walkthrough]].",
    "frozen": true,
    "page_name": "Code-Walkthrough-2026-07-27_v0.17.0-release",
    "render": "doc+banner",
-   "render_hash": "82f8147618aa",
+   "render_hash": "77c46af32a6b",
    "source": "docs/designs/2026-07-27_v0.17.0-release_code_walkthrough.md",
    "source_hash": "b0e6fd55b4cd",
    "title": "Worklog \u2014 Code Walkthrough",
@@ -5386,11 +5386,11 @@
    "wiki_key": "design/2026-07-27_v0.17.0-release-code-walkthrough"
   },
   {
-   "banner": "> **Snapshot** of release v0.17.0 (2026-07-27) \u2014 frozen record. The current version is [[Design-Doc]].",
+   "banner": "> **Snapshot** of release v0.17.0 (2026-07-27) : frozen record. The current version is [[Design-Doc]].",
    "frozen": true,
    "page_name": "Design-Doc-2026-07-27_v0.17.0-release",
    "render": "doc+banner",
-   "render_hash": "157a134c4a7f",
+   "render_hash": "91d4e084579f",
    "source": "docs/designs/2026-07-27_v0.17.0-release_design_doc.md",
    "source_hash": "07ea5ec4d2b0",
    "title": "Worklog \u2014 Software Design Document",
@@ -5398,11 +5398,11 @@
    "wiki_key": "design/2026-07-27_v0.17.0-release-design-doc"
   },
   {
-   "banner": "> **Snapshot** of release v0.17.1 (2026-07-28) \u2014 frozen record. The current version is [[Code-Walkthrough]].",
+   "banner": "> **Snapshot** of release v0.17.1 (2026-07-28) : frozen record. The current version is [[Code-Walkthrough]].",
    "frozen": true,
    "page_name": "Code-Walkthrough-2026-07-28_v0.17.1-release",
    "render": "doc+banner",
-   "render_hash": "cf2c04f31579",
+   "render_hash": "fe0ab1b59348",
    "source": "docs/designs/2026-07-28_v0.17.1-release_code_walkthrough.md",
    "source_hash": "f79549644f70",
    "title": "Worklog \u2014 Code Walkthrough",
@@ -5410,11 +5410,11 @@
    "wiki_key": "design/2026-07-28_v0.17.1-release-code-walkthrough"
   },
   {
-   "banner": "> **Snapshot** of release v0.17.1 (2026-07-28) \u2014 frozen record. The current version is [[Design-Doc]].",
+   "banner": "> **Snapshot** of release v0.17.1 (2026-07-28) : frozen record. The current version is [[Design-Doc]].",
    "frozen": true,
    "page_name": "Design-Doc-2026-07-28_v0.17.1-release",
    "render": "doc+banner",
-   "render_hash": "5ec7bfe9a289",
+   "render_hash": "b0eed9de3bb5",
    "source": "docs/designs/2026-07-28_v0.17.1-release_design_doc.md",
    "source_hash": "6d853030418a",
    "title": "Worklog \u2014 Software Design Document",
@@ -5422,11 +5422,11 @@
    "wiki_key": "design/2026-07-28_v0.17.1-release-design-doc"
   },
   {
-   "banner": "> **Snapshot** of release v0.18.0 (2026-07-29) \u2014 frozen record. The current version is [[Code-Walkthrough]].",
+   "banner": "> **Snapshot** of release v0.18.0 (2026-07-29) : frozen record. The current version is [[Code-Walkthrough]].",
    "frozen": true,
    "page_name": "Code-Walkthrough-2026-07-29_v0.18.0-release",
    "render": "doc+banner",
-   "render_hash": "1c034bc9885f",
+   "render_hash": "bc986ed084b6",
    "source": "docs/designs/2026-07-29_v0.18.0-release_code_walkthrough.md",
    "source_hash": "dd5cd71d7741",
    "title": "Worklog \u2014 Code Walkthrough",
@@ -5434,11 +5434,11 @@
    "wiki_key": "design/2026-07-29_v0.18.0-release-code-walkthrough"
   },
   {
-   "banner": "> **Snapshot** of release v0.18.0 (2026-07-29) \u2014 frozen record. The current version is [[Design-Doc]].",
+   "banner": "> **Snapshot** of release v0.18.0 (2026-07-29) : frozen record. The current version is [[Design-Doc]].",
    "frozen": true,
    "page_name": "Design-Doc-2026-07-29_v0.18.0-release",
    "render": "doc+banner",
-   "render_hash": "1cd9c8bc9da8",
+   "render_hash": "9f3d37041266",
    "source": "docs/designs/2026-07-29_v0.18.0-release_design_doc.md",
    "source_hash": "344d2be5d32e",
    "title": "Worklog \u2014 Software Design Document",
@@ -5446,11 +5446,11 @@
    "wiki_key": "design/2026-07-29_v0.18.0-release-design-doc"
   },
   {
-   "banner": "> **Snapshot** of release v0.19.1 (2026-08-02) \u2014 frozen record. The current version is [[Code-Walkthrough]].",
+   "banner": "> **Snapshot** of release v0.19.1 (2026-08-02) : frozen record. The current version is [[Code-Walkthrough]].",
    "frozen": true,
    "page_name": "Code-Walkthrough-2026-08-02_v0.19.1-release",
    "render": "doc+banner",
-   "render_hash": "11f0462fbb35",
+   "render_hash": "0754a3503473",
    "source": "docs/designs/2026-08-02_v0.19.1-release_code_walkthrough.md",
    "source_hash": "1aa978d8d7ea",
    "title": "Worklog \u2014 Code Walkthrough",
@@ -5458,11 +5458,11 @@
    "wiki_key": "design/2026-08-02_v0.19.1-release-code-walkthrough"
   },
   {
-   "banner": "> **Snapshot** of release v0.19.1 (2026-08-02) \u2014 frozen record. The current version is [[Design-Doc]].",
+   "banner": "> **Snapshot** of release v0.19.1 (2026-08-02) : frozen record. The current version is [[Design-Doc]].",
    "frozen": true,
    "page_name": "Design-Doc-2026-08-02_v0.19.1-release",
    "render": "doc+banner",
-   "render_hash": "7d548ac5baae",
+   "render_hash": "602075e74dba",
    "source": "docs/designs/2026-08-02_v0.19.1-release_design_doc.md",
    "source_hash": "d036da50180c",
    "title": "Worklog \u2014 Software Design Document",
@@ -5470,11 +5470,11 @@
    "wiki_key": "design/2026-08-02_v0.19.1-release-design-doc"
   },
   {
-   "banner": "> **Snapshot** of release v0.20.0 (2026-08-03) \u2014 frozen record. The current version is [[Code-Walkthrough]].",
+   "banner": "> **Snapshot** of release v0.20.0 (2026-08-03) : frozen record. The current version is [[Code-Walkthrough]].",
    "frozen": true,
    "page_name": "Code-Walkthrough-2026-08-03_v0.20.0-release",
    "render": "doc+banner",
-   "render_hash": "b6c5bca2085e",
+   "render_hash": "d9bccc51340b",
    "source": "docs/designs/2026-08-03_v0.20.0-release_code_walkthrough.md",
    "source_hash": "61207c676d7a",
    "title": "Worklog \u2014 Code Walkthrough",
@@ -5482,11 +5482,11 @@
    "wiki_key": "design/2026-08-03_v0.20.0-release-code-walkthrough"
   },
   {
-   "banner": "> **Snapshot** of release v0.20.0 (2026-08-03) \u2014 frozen record. The current version is [[Design-Doc]].",
+   "banner": "> **Snapshot** of release v0.20.0 (2026-08-03) : frozen record. The current version is [[Design-Doc]].",
    "frozen": true,
    "page_name": "Design-Doc-2026-08-03_v0.20.0-release",
    "render": "doc+banner",
-   "render_hash": "d4024f4dfa16",
+   "render_hash": "6803bc292167",
    "source": "docs/designs/2026-08-03_v0.20.0-release_design_doc.md",
    "source_hash": "24969322b2a9",
    "title": "Worklog \u2014 Software Design Document",
@@ -5494,11 +5494,11 @@
    "wiki_key": "design/2026-08-03_v0.20.0-release-design-doc"
   },
   {
-   "banner": "> **Snapshot** of release v0.21.0 (2026-08-04) \u2014 frozen record. The current version is [[Code-Walkthrough]].",
+   "banner": "> **Snapshot** of release v0.21.0 (2026-08-04) : frozen record. The current version is [[Code-Walkthrough]].",
    "frozen": true,
    "page_name": "Code-Walkthrough-2026-08-04_v0.21.0-release",
    "render": "doc+banner",
-   "render_hash": "b4da5c62abe5",
+   "render_hash": "3613d4c0cacd",
    "source": "docs/designs/2026-08-04_v0.21.0-release_code_walkthrough.md",
    "source_hash": "3d2becfcdf6f",
    "title": "Worklog \u2014 Code Walkthrough",
@@ -5506,11 +5506,11 @@
    "wiki_key": "design/2026-08-04_v0.21.0-release-code-walkthrough"
   },
   {
-   "banner": "> **Snapshot** of release v0.21.0 (2026-08-04) \u2014 frozen record. The current version is [[Design-Doc]].",
+   "banner": "> **Snapshot** of release v0.21.0 (2026-08-04) : frozen record. The current version is [[Design-Doc]].",
    "frozen": true,
    "page_name": "Design-Doc-2026-08-04_v0.21.0-release",
    "render": "doc+banner",
-   "render_hash": "f674dd2a2900",
+   "render_hash": "88306bbe6d7a",
    "source": "docs/designs/2026-08-04_v0.21.0-release_design_doc.md",
    "source_hash": "a5d32684771b",
    "title": "Worklog \u2014 Software Design Document",
@@ -5518,11 +5518,11 @@
    "wiki_key": "design/2026-08-04_v0.21.0-release-design-doc"
   },
   {
-   "banner": "> **Snapshot** of release v0.22.1 (2026-08-06) \u2014 frozen record. The current version is [[Code-Walkthrough]].",
+   "banner": "> **Snapshot** of release v0.22.1 (2026-08-06) : frozen record. The current version is [[Code-Walkthrough]].",
    "frozen": true,
    "page_name": "Code-Walkthrough-2026-08-06_v0.22.1-release",
    "render": "doc+banner",
-   "render_hash": "9f903b0a93b0",
+   "render_hash": "82769c47b193",
    "source": "docs/designs/2026-08-06_v0.22.1-release_code_walkthrough.md",
    "source_hash": "12ae728a13d9",
    "title": "Worklog \u2014 Code Walkthrough",
@@ -5530,11 +5530,11 @@
    "wiki_key": "design/2026-08-06_v0.22.1-release-code-walkthrough"
   },
   {
-   "banner": "> **Snapshot** of release v0.22.1 (2026-08-06) \u2014 frozen record. The current version is [[Design-Doc]].",
+   "banner": "> **Snapshot** of release v0.22.1 (2026-08-06) : frozen record. The current version is [[Design-Doc]].",
    "frozen": true,
    "page_name": "Design-Doc-2026-08-06_v0.22.1-release",
    "render": "doc+banner",
-   "render_hash": "68a8d9d5a0c1",
+   "render_hash": "de1de551699c",
    "source": "docs/designs/2026-08-06_v0.22.1-release_design_doc.md",
    "source_hash": "206dde05b1b8",
    "title": "Worklog \u2014 Software Design Document",
@@ -5542,11 +5542,11 @@
    "wiki_key": "design/2026-08-06_v0.22.1-release-design-doc"
   },
   {
-   "banner": "> **Snapshot** of release v0.24.3 (2026-08-18) \u2014 frozen record. The current version is [[Code-Walkthrough]].",
+   "banner": "> **Snapshot** of release v0.24.3 (2026-08-18) : frozen record. The current version is [[Code-Walkthrough]].",
    "frozen": true,
    "page_name": "Code-Walkthrough-2026-08-18_v0.24.3-release",
    "render": "doc+banner",
-   "render_hash": "cb66d136c066",
+   "render_hash": "fbbbb3fd245a",
    "source": "docs/designs/2026-08-18_v0.24.3-release_code_walkthrough.md",
    "source_hash": "cc011f89f2ad",
    "title": "Worklog \u2014 Code Walkthrough",
@@ -5554,11 +5554,11 @@
    "wiki_key": "design/2026-08-18_v0.24.3-release-code-walkthrough"
   },
   {
-   "banner": "> **Snapshot** of release v0.24.3 (2026-08-18) \u2014 frozen record. The current version is [[Design-Doc]].",
+   "banner": "> **Snapshot** of release v0.24.3 (2026-08-18) : frozen record. The current version is [[Design-Doc]].",
    "frozen": true,
    "page_name": "Design-Doc-2026-08-18_v0.24.3-release",
    "render": "doc+banner",
-   "render_hash": "7b3de0babd78",
+   "render_hash": "5370547d3d6f",
    "source": "docs/designs/2026-08-18_v0.24.3-release_design_doc.md",
    "source_hash": "f586000bbb97",
    "title": "Worklog \u2014 Software Design Document",
@@ -5566,11 +5566,11 @@
    "wiki_key": "design/2026-08-18_v0.24.3-release-design-doc"
   },
   {
-   "banner": "> **Snapshot** of release v0.24.10 (2026-09-19) \u2014 frozen record. The current version is [[Code-Walkthrough]].",
+   "banner": "> **Snapshot** of release v0.24.10 (2026-09-19) : frozen record. The current version is [[Code-Walkthrough]].",
    "frozen": true,
    "page_name": "Design-Freeze-2026-09-19_v0.24.10-release",
    "render": "doc+banner",
-   "render_hash": "59aa752af518",
+   "render_hash": "0a50c61c2b6c",
    "source": "docs/designs/2026-09-19_v0.24.10-release.md",
    "source_hash": "d9df6e445e8c",
    "title": "Design freeze: v0.24.10",
@@ -5578,11 +5578,11 @@
    "wiki_key": "design/2026-09-19_v0.24.10-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.24.11 (2026-09-19) \u2014 frozen record. The current version is [[Code-Walkthrough]].",
+   "banner": "> **Snapshot** of release v0.24.11 (2026-09-19) : frozen record. The current version is [[Code-Walkthrough]].",
    "frozen": true,
    "page_name": "Design-Freeze-2026-09-19_v0.24.11-release",
    "render": "doc+banner",
-   "render_hash": "c3de282783b9",
+   "render_hash": "76de3220a82a",
    "source": "docs/designs/2026-09-19_v0.24.11-release.md",
    "source_hash": "1bf5474974e0",
    "title": "Design freeze: v0.24.11",
@@ -5590,11 +5590,11 @@
    "wiki_key": "design/2026-09-19_v0.24.11-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.24.12 (2026-09-19) \u2014 frozen record. The current version is [[Code-Walkthrough]].",
+   "banner": "> **Snapshot** of release v0.24.12 (2026-09-19) : frozen record. The current version is [[Code-Walkthrough]].",
    "frozen": true,
    "page_name": "Design-Freeze-2026-09-19_v0.24.12-release",
    "render": "doc+banner",
-   "render_hash": "52f640e2915f",
+   "render_hash": "7c798b8b8f1a",
    "source": "docs/designs/2026-09-19_v0.24.12-release.md",
    "source_hash": "ee868767ab73",
    "title": "Design freeze: v0.24.12",
@@ -5602,11 +5602,11 @@
    "wiki_key": "design/2026-09-19_v0.24.12-release"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version; regenerated at 2026-09-21T00:00:00Z. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version; regenerated at 2026-09-21T00:00:00Z. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "Code-Walkthrough",
    "render": "doc+banner",
-   "render_hash": "0eb7061d62d9",
+   "render_hash": "5c1c3fcf7b3f",
    "source": "docs/designs/current_code_walkthrough.md",
    "source_hash": "4a90449fc8e8",
    "title": "Worklog \u2014 Code Walkthrough",
@@ -5614,11 +5614,11 @@
    "wiki_key": "design/current-code-walkthrough"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version; regenerated at 2026-09-21T00:00:00Z. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version; regenerated at 2026-09-21T00:00:00Z. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "Design-Doc",
    "render": "doc+banner",
-   "render_hash": "e23d87a8c504",
+   "render_hash": "3051025a44cc",
    "source": "docs/designs/current_design_doc.md",
    "source_hash": "c4b573575a94",
    "title": "Worklog \u2014 Software Design Document",
@@ -5626,11 +5626,11 @@
    "wiki_key": "design/current-design-doc"
   },
   {
-   "banner": "> **Current** \u2014 completed plan; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : completed plan; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-2026-07-17_worklog-core_plan",
    "render": "doc+banner",
-   "render_hash": "b9edaab61e8a",
+   "render_hash": "e57c82253def",
    "source": "docs/plans/2026-07-17_worklog-core_plan.md",
    "source_hash": "1470921807cc",
    "title": "Worklog Core (Spec \u00a718 Steps 3\u20134 + CI) Implementation Plan",
@@ -5638,11 +5638,11 @@
    "wiki_key": "plan/2026-07-17_worklog-core_plan"
   },
   {
-   "banner": "> **Current** \u2014 completed plan; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : completed plan; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-claude-plugin",
    "render": "doc+banner",
-   "render_hash": "b9852d8d5e23",
+   "render_hash": "d08a72068389",
    "source": "docs/plans/2026-07-18-claude-plugin.md",
    "source_hash": "da728f9fc3ce",
    "title": "Worklog Claude plugin",
@@ -5650,11 +5650,11 @@
    "wiki_key": "plan/2026-07-18-claude-plugin"
   },
   {
-   "banner": "> **Current** \u2014 completed plan; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : completed plan; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-docs-wiki-dogfood",
    "render": "doc+banner",
-   "render_hash": "7aeb07e13e69",
+   "render_hash": "860038ab23f7",
    "source": "docs/plans/2026-07-18-docs-wiki-dogfood.md",
    "source_hash": "a350522424eb",
    "title": "Docs, wiki publishing & dogfood discipline",
@@ -5662,11 +5662,11 @@
    "wiki_key": "plan/2026-07-18-docs-wiki-dogfood"
   },
   {
-   "banner": "> **Current** \u2014 completed plan; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : completed plan; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-adr",
    "render": "doc+banner",
-   "render_hash": "6b80503d1aeb",
+   "render_hash": "89d991de5d89",
    "source": "docs/plans/2026-07-19-adr.md",
    "source_hash": "e085da89b41b",
    "title": "Architecture Decision Records \u2014 schema-validated, wiki-synced",
@@ -5674,11 +5674,11 @@
    "wiki_key": "plan/2026-07-19-adr"
   },
   {
-   "banner": "> **Current** \u2014 completed plan; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : completed plan; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-grok-viz-background-execution",
    "render": "doc+banner",
-   "render_hash": "46491c2717aa",
+   "render_hash": "eb3583d31f1b",
    "source": "docs/plans/2026-07-22-grok-viz-background-execution.md",
    "source_hash": "0389626bbcd7",
    "title": "Grok viz \u2014 background-subagent execution rule (amendment record)",
@@ -5686,11 +5686,11 @@
    "wiki_key": "plan/2026-07-22-grok-viz-background-execution"
   },
   {
-   "banner": "> **Current** \u2014 completed plan; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : completed plan; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-wiki-ticket-ui-ia",
    "render": "doc+banner",
-   "render_hash": "1e53632ed04a",
+   "render_hash": "6f10c568da33",
    "source": "docs/plans/2026-07-22-wiki-ticket-ui-ia.md",
    "source_hash": "5600b47024e4",
    "title": "WikiTicket UI \u2014 IA-aware dashboard (supersedes wiki-ticket-ui)",
@@ -5698,11 +5698,11 @@
    "wiki_key": "plan/2026-07-22-wiki-ticket-ui-ia"
   },
   {
-   "banner": "> **Current** \u2014 completed plan; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : completed plan; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-artifact-pages",
    "render": "doc+banner",
-   "render_hash": "162187f6d4a2",
+   "render_hash": "872fcfe6e613",
    "source": "docs/plans/2026-07-24-artifact-pages.md",
    "source_hash": "1d96de6ab670",
    "title": "Extend IA to tickets, PRs, and releases (artifact pages)",
@@ -5710,11 +5710,11 @@
    "wiki_key": "plan/2026-07-24-artifact-pages"
   },
   {
-   "banner": "> **Current** \u2014 completed plan; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : completed plan; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-branch-discipline-hooks",
    "render": "doc+banner",
-   "render_hash": "5680e9e0e787",
+   "render_hash": "13ff8801ec32",
    "source": "docs/plans/2026-07-25-branch-discipline-hooks.md",
    "source_hash": "60fcab2c4136",
    "title": "Branch-discipline hooks: never commit on main, always reference work",
@@ -5722,11 +5722,11 @@
    "wiki_key": "plan/2026-07-25-branch-discipline-hooks"
   },
   {
-   "banner": "> **Current** \u2014 completed plan; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : completed plan; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-wiki-driven-integration-guides",
    "render": "doc+banner",
-   "render_hash": "bb27f46b360c",
+   "render_hash": "dde30c62a8f5",
    "source": "docs/plans/2026-07-25-wiki-driven-integration-guides.md",
    "source_hash": "a8f801a1ec55",
    "title": "Wiki-Driven Integration Guides for SDD tools and ticket/wiki systems",
@@ -5734,11 +5734,11 @@
    "wiki_key": "plan/2026-07-25-wiki-driven-integration-guides"
   },
   {
-   "banner": "> **Current** \u2014 completed plan; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : completed plan; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-declare-graph-engineering",
    "render": "doc+banner",
-   "render_hash": "3d0ad513cb74",
+   "render_hash": "896c8e172202",
    "source": "docs/plans/2026-07-26-declare-graph-engineering.md",
    "source_hash": "0f5bdb0fe573",
    "title": "Declare wiki_ticket_sdd as a Graph Engineering system",
@@ -5746,11 +5746,11 @@
    "wiki_key": "plan/2026-07-26-declare-graph-engineering"
   },
   {
-   "banner": "> **Current** \u2014 completed plan; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : completed plan; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-post-v017-drift-and-prefix-resolution",
    "render": "doc+banner",
-   "render_hash": "400f15fbb0ec",
+   "render_hash": "0d3c3f36cb20",
    "source": "docs/plans/2026-07-27-post-v017-drift-and-prefix-resolution.md",
    "source_hash": "e520c65a3a63",
    "title": "Clear post-v0.17.0 drift and fix the prefix-ULID log corruption",
@@ -5758,11 +5758,11 @@
    "wiki_key": "plan/2026-07-27-post-v017-drift-and-prefix-resolution"
   },
   {
-   "banner": "> **Current** \u2014 completed plan; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : completed plan; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-one-owner-per-external-key",
    "render": "doc+banner",
-   "render_hash": "083d0408ed85",
+   "render_hash": "c7013a63b0ca",
    "source": "docs/plans/2026-07-28-one-owner-per-external-key.md",
    "source_hash": "26c0573fe479",
    "title": "One local owner per remote ticket (#226)",
@@ -5770,11 +5770,11 @@
    "wiki_key": "plan/2026-07-28-one-owner-per-external-key"
   },
   {
-   "banner": "> **Current** \u2014 completed plan; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : completed plan; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-close-p1-epics-and-settle-merge-and-gone-questions",
    "render": "doc+banner",
-   "render_hash": "45316c9b5162",
+   "render_hash": "ef846b88b100",
    "source": "docs/plans/2026-07-30-close-p1-epics-and-settle-merge-and-gone-questions.md",
    "source_hash": "548f5cbe6873",
    "title": "Close both P1 epics, settle the merge-strategy and GONE questions",
@@ -5782,11 +5782,11 @@
    "wiki_key": "plan/2026-07-30-close-p1-epics-and-settle-merge-and-gone-questions"
   },
   {
-   "banner": "> **Current** \u2014 completed plan; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : completed plan; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-configurable-item-fields",
    "render": "doc+banner",
-   "render_hash": "5bc35eeb2d0e",
+   "render_hash": "c94fc0f81417",
    "source": "docs/plans/2026-08-01-configurable-item-fields.md",
    "source_hash": "a2dc33b9d4a3",
    "title": "Configurable optional fields on the work item",
@@ -5794,11 +5794,11 @@
    "wiki_key": "plan/2026-08-01-configurable-item-fields"
   },
   {
-   "banner": "> **Current** \u2014 completed plan; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : completed plan; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-plan-banner-state",
    "render": "doc+banner",
-   "render_hash": "e22adb77b6db",
+   "render_hash": "730eb2dad7df",
    "source": "docs/plans/2026-08-02-plan-banner-state.md",
    "source_hash": "c290c1d2674c",
    "title": "A plan's banner should say which plan it is",
@@ -5806,11 +5806,11 @@
    "wiki_key": "plan/2026-08-02-plan-banner-state"
   },
   {
-   "banner": "> **Current** \u2014 completed plan; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : completed plan; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-trace-check-scope",
    "render": "doc+banner",
-   "render_hash": "e27ea4cf7d5d",
+   "render_hash": "79754cf9d4e2",
    "source": "docs/plans/2026-08-02-trace-check-scope.md",
    "source_hash": "9a33c85750f5",
    "title": "Scope the traceability gate to the claim it actually makes",
@@ -5818,11 +5818,11 @@
    "wiki_key": "plan/2026-08-02-trace-check-scope"
   },
   {
-   "banner": "> **Current** \u2014 completed plan; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : completed plan; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-doc-provenance-and-verification",
    "render": "doc+banner",
-   "render_hash": "b7eeb2f4c593",
+   "render_hash": "3a37494ca1aa",
    "source": "docs/plans/2026-08-03-doc-provenance-and-verification.md",
    "source_hash": "af0c57d7a304",
    "title": "Git provenance on generated docs, and the verifier it enables",
@@ -5830,11 +5830,11 @@
    "wiki_key": "plan/2026-08-03-doc-provenance-and-verification"
   },
   {
-   "banner": "> **Current** \u2014 the current plan; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : the current plan; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-retention",
    "render": "doc+banner",
-   "render_hash": "7f4c20fa1437",
+   "render_hash": "d03a1a2d7f2c",
    "source": "docs/plans/2026-08-30-retention.md",
    "source_hash": "cc1d76d8f17b",
    "title": "Compaction archives old closed items; never deletes",
@@ -5842,11 +5842,11 @@
    "wiki_key": "plan/2026-08-30-retention"
   },
   {
-   "banner": "> **Current** \u2014 completed plan; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : completed plan; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-review-v0-24-10-and-open-tickets",
    "render": "doc+banner",
-   "render_hash": "e448e95c6bf4",
+   "render_hash": "f06b5568913a",
    "source": "docs/plans/2026-09-19-review-v0-24-10-and-open-tickets.md",
    "source_hash": "16eaeea4b317",
    "title": "Fix the v0.24.10 review findings and close #412 and #413",
@@ -5854,11 +5854,11 @@
    "wiki_key": "plan/2026-09-19-review-v0-24-10-and-open-tickets"
   },
   {
-   "banner": "> **Current** \u2014 completed plan; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : completed plan; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-design-docs-release-sync",
    "render": "doc+banner",
-   "render_hash": "df7b9fc2c527",
+   "render_hash": "7ff83c9e4095",
    "source": "docs/plans/2026-07-19-design-docs-release-sync.md",
    "source_hash": "128373920286",
    "title": "Design docs + code walkthroughs with release-time doc sync",
@@ -5866,11 +5866,11 @@
    "wiki_key": "plan/design-docs-release-sync"
   },
   {
-   "banner": "> **Current** \u2014 plan not yet started; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : plan not yet started; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-grok-compat-and-mermaid-viz",
    "render": "doc+banner",
-   "render_hash": "097ef8f569ce",
+   "render_hash": "67a7a27ebfa3",
    "source": "docs/plans/2026-07-19-grok-compat-and-mermaid-viz.md",
    "source_hash": "a69ff48ed800",
    "title": "Grok Build compatibility statement + Mermaid roadmap visualization",
@@ -5878,11 +5878,11 @@
    "wiki_key": "plan/grok-compat-and-mermaid-viz"
   },
   {
-   "banner": "> **Current** \u2014 completed plan; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : completed plan; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-ia-content-model",
    "render": "doc+banner",
-   "render_hash": "8a0841afe236",
+   "render_hash": "3899d74087e7",
    "source": "docs/plans/2026-07-22-ia-content-model.md",
    "source_hash": "a1f5f19ef83d",
    "title": "IA & content model (supersedes wiki-information-architecture)",
@@ -5890,11 +5890,11 @@
    "wiki_key": "plan/ia-content-model"
   },
   {
-   "banner": "> **Current** \u2014 plan not yet started; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : plan not yet started; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-ticket-sync-and-init-detection",
    "render": "doc+banner",
-   "render_hash": "f2b1416b99d1",
+   "render_hash": "06ecb823dd1f",
    "source": "docs/plans/2026-07-18-ticket-sync-and-init-detection.md",
    "source_hash": "b63edce27c14",
    "title": "Ticket sync (push-only, GitHub Issues) + /worklog:init system detection",
@@ -5902,11 +5902,11 @@
    "wiki_key": "plan/ticket-sync-and-init-detection"
   },
   {
-   "banner": "> **Current** \u2014 plan not yet started; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : plan not yet started; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-typed-adapter-contract",
    "render": "doc+banner",
-   "render_hash": "0a9fcbedce11",
+   "render_hash": "874e8ed698ae",
    "source": "docs/plans/2026-07-18-typed-adapter-contract.md",
    "source_hash": "25723fc01fe2",
    "title": "Typed Adapter Contract for ticket-sync",
@@ -5914,11 +5914,11 @@
    "wiki_key": "plan/typed-adapter-contract"
   },
   {
-   "banner": "> **Superseded** by [[Plan-ia-content-model]] \u2014 kept as the record of why the earlier approach changed.",
+   "banner": "> **Superseded** by [[Plan-ia-content-model]] : kept as the record of why the earlier approach changed.",
    "frozen": true,
    "page_name": "Plan-wiki-information-architecture",
    "render": "doc+banner",
-   "render_hash": "b7d9d224d383",
+   "render_hash": "0119e13e7c58",
    "source": "docs/plans/2026-07-22-wiki-information-architecture.md",
    "source_hash": "e0f589302c8a",
    "title": "Wiki information architecture",
@@ -5926,11 +5926,11 @@
    "wiki_key": "plan/wiki-information-architecture"
   },
   {
-   "banner": "> **Superseded** by [[Plan-wiki-ticket-ui-ia]] \u2014 kept as the record of why the earlier approach changed.",
+   "banner": "> **Superseded** by [[Plan-wiki-ticket-ui-ia]] : kept as the record of why the earlier approach changed.",
    "frozen": true,
    "page_name": "Plan-wiki-ticket-ui",
    "render": "doc+banner",
-   "render_hash": "3dccc70820fe",
+   "render_hash": "36aa769b933c",
    "source": "docs/plans/2026-07-21-wiki-ticket-ui.md",
    "source_hash": "70ba242571e2",
    "title": "WikiTicket UI \u2014 project status dashboard (wiki_ticket_sdd_ui)",
@@ -5938,11 +5938,11 @@
    "wiki_key": "plan/wiki-ticket-ui"
   },
   {
-   "banner": "> **Current** \u2014 plan not yet started; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : plan not yet started; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-work-taxonomy",
    "render": "doc+banner",
-   "render_hash": "5f42516dafee",
+   "render_hash": "4e5f44aadb17",
    "source": "docs/plans/2026-07-18-work-taxonomy.md",
    "source_hash": "bc62741ea9ef",
    "title": "Work Taxonomy + Flag-Gated Classifier",
@@ -5950,11 +5950,11 @@
    "wiki_key": "plan/work-taxonomy"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "Plugin-Guide",
    "render": "doc+banner",
-   "render_hash": "e5a8cd2049b4",
+   "render_hash": "85f3631eecc5",
    "source": "docs/user_guide/plugin-guide.md",
    "source_hash": "4803649ad3e1",
    "title": "WikiTicket SDD \u2014 Plugin Guide",
@@ -5962,11 +5962,11 @@
    "wiki_key": "plugin-guide"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version; regenerated at 2026-12-12T18:44:58Z. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version; regenerated at 2026-12-12T18:44:58Z. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "Roadmap",
    "render": "doc+banner",
-   "render_hash": "a39ae504d127",
+   "render_hash": "cce14fc6e299",
    "source": "docs/roadmap.md",
    "source_hash": "e2a679ad96fb",
    "title": "Roadmap",
@@ -5974,11 +5974,11 @@
    "wiki_key": "roadmap"
   },
   {
-   "banner": "> **Snapshot** of release v0.11.0 (2026-07-19) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.11.0 (2026-07-19) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-07-19_v0.11.0-release",
    "render": "doc+banner",
-   "render_hash": "ca30a0821c57",
+   "render_hash": "3555ddfba4b9",
    "source": "docs/roadmap/2026-07-19_v0.11.0-release.md",
    "source_hash": "e243d9332cbc",
    "title": "Roadmap",
@@ -5986,11 +5986,11 @@
    "wiki_key": "roadmap-snapshot/2026-07-19_v0.11.0-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.12.0 (2026-07-21) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.12.0 (2026-07-21) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-07-21_v0.12.0-release",
    "render": "doc+banner",
-   "render_hash": "1bdd323e1c6d",
+   "render_hash": "83917e90cafb",
    "source": "docs/roadmap/2026-07-21_v0.12.0-release.md",
    "source_hash": "12ff6d8b60e0",
    "title": "Roadmap",
@@ -5998,11 +5998,11 @@
    "wiki_key": "roadmap-snapshot/2026-07-21_v0.12.0-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.12.1 (2026-07-21) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.12.1 (2026-07-21) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-07-21_v0.12.1-release",
    "render": "doc+banner",
-   "render_hash": "700a5d4583a2",
+   "render_hash": "d4680d0e5cad",
    "source": "docs/roadmap/2026-07-21_v0.12.1-release.md",
    "source_hash": "976823d4ca83",
    "title": "Roadmap",
@@ -6010,11 +6010,11 @@
    "wiki_key": "roadmap-snapshot/2026-07-21_v0.12.1-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.13.0 (2026-07-23) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.13.0 (2026-07-23) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-07-23_v0.13.0-release",
    "render": "doc+banner",
-   "render_hash": "0bc38876b79f",
+   "render_hash": "b49244cebaec",
    "source": "docs/roadmap/2026-07-23_v0.13.0-release.md",
    "source_hash": "6142183c4344",
    "title": "Roadmap",
@@ -6022,11 +6022,11 @@
    "wiki_key": "roadmap-snapshot/2026-07-23_v0.13.0-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.14.0 (2026-07-24) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.14.0 (2026-07-24) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-07-24_v0.14.0-release",
    "render": "doc+banner",
-   "render_hash": "68713daa2379",
+   "render_hash": "ce7ac775d1ae",
    "source": "docs/roadmap/2026-07-24_v0.14.0-release.md",
    "source_hash": "16b27ab54fae",
    "title": "Roadmap",
@@ -6034,11 +6034,11 @@
    "wiki_key": "roadmap-snapshot/2026-07-24_v0.14.0-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.15.0 (2026-07-25) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.15.0 (2026-07-25) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-07-25_v0.15.0-release",
    "render": "doc+banner",
-   "render_hash": "11e599b1a730",
+   "render_hash": "96e4027d7da0",
    "source": "docs/roadmap/2026-07-25_v0.15.0-release.md",
    "source_hash": "718b4bc7df80",
    "title": "Roadmap",
@@ -6046,11 +6046,11 @@
    "wiki_key": "roadmap-snapshot/2026-07-25_v0.15.0-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.15.1 (2026-07-25) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.15.1 (2026-07-25) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-07-25_v0.15.1-release",
    "render": "doc+banner",
-   "render_hash": "f400546ab31e",
+   "render_hash": "34381e453eea",
    "source": "docs/roadmap/2026-07-25_v0.15.1-release.md",
    "source_hash": "e44139287c5e",
    "title": "Roadmap",
@@ -6058,11 +6058,11 @@
    "wiki_key": "roadmap-snapshot/2026-07-25_v0.15.1-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.16.0 (2026-07-26) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.16.0 (2026-07-26) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-07-26_v0.16.0-release",
    "render": "doc+banner",
-   "render_hash": "a0ad88927da2",
+   "render_hash": "bf8d49e63b0a",
    "source": "docs/roadmap/2026-07-26_v0.16.0-release.md",
    "source_hash": "e44139287c5e",
    "title": "Roadmap",
@@ -6070,11 +6070,11 @@
    "wiki_key": "roadmap-snapshot/2026-07-26_v0.16.0-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.16.1 (2026-07-26) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.16.1 (2026-07-26) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-07-26_v0.16.1-release",
    "render": "doc+banner",
-   "render_hash": "93e94f882b9b",
+   "render_hash": "1856e1b885e2",
    "source": "docs/roadmap/2026-07-26_v0.16.1-release.md",
    "source_hash": "b0a57e328d68",
    "title": "Roadmap",
@@ -6082,11 +6082,11 @@
    "wiki_key": "roadmap-snapshot/2026-07-26_v0.16.1-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.17.0 (2026-07-27) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.17.0 (2026-07-27) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-07-27_v0.17.0-release",
    "render": "doc+banner",
-   "render_hash": "b82522e0c316",
+   "render_hash": "9c649bf16e58",
    "source": "docs/roadmap/2026-07-27_v0.17.0-release.md",
    "source_hash": "b0a57e328d68",
    "title": "Roadmap",
@@ -6094,11 +6094,11 @@
    "wiki_key": "roadmap-snapshot/2026-07-27_v0.17.0-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.17.1 (2026-07-28) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.17.1 (2026-07-28) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-07-28_v0.17.1-release",
    "render": "doc+banner",
-   "render_hash": "dd98f3362a7b",
+   "render_hash": "db813a632972",
    "source": "docs/roadmap/2026-07-28_v0.17.1-release.md",
    "source_hash": "dfd010a07d72",
    "title": "Roadmap",
@@ -6106,11 +6106,11 @@
    "wiki_key": "roadmap-snapshot/2026-07-28_v0.17.1-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.18.0 (2026-07-29) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.18.0 (2026-07-29) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-07-29_v0.18.0-release",
    "render": "doc+banner",
-   "render_hash": "7d9bb0ad827b",
+   "render_hash": "df0d19f6a0af",
    "source": "docs/roadmap/2026-07-29_v0.18.0-release.md",
    "source_hash": "40e4b728e651",
    "title": "Roadmap",
@@ -6118,11 +6118,11 @@
    "wiki_key": "roadmap-snapshot/2026-07-29_v0.18.0-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.19.0 (2026-08-01) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.19.0 (2026-08-01) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-08-01_v0.19.0-release",
    "render": "doc+banner",
-   "render_hash": "16875ebf5370",
+   "render_hash": "5bdff8376f25",
    "source": "docs/roadmap/2026-08-01_v0.19.0-release.md",
    "source_hash": "57b3d4839877",
    "title": "Roadmap",
@@ -6130,11 +6130,11 @@
    "wiki_key": "roadmap-snapshot/2026-08-01_v0.19.0-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.19.1 (2026-08-01) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.19.1 (2026-08-01) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-08-01_v0.19.1-release",
    "render": "doc+banner",
-   "render_hash": "dafd68186362",
+   "render_hash": "4433a7c8c8bc",
    "source": "docs/roadmap/2026-08-01_v0.19.1-release.md",
    "source_hash": "8104b2c516f0",
    "title": "Roadmap",
@@ -6142,11 +6142,11 @@
    "wiki_key": "roadmap-snapshot/2026-08-01_v0.19.1-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.20.0 (2026-08-03) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.20.0 (2026-08-03) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-08-03_v0.20.0-release",
    "render": "doc+banner",
-   "render_hash": "763a5e9280a2",
+   "render_hash": "e4d442c253b8",
    "source": "docs/roadmap/2026-08-03_v0.20.0-release.md",
    "source_hash": "f405b6880033",
    "title": "Roadmap",
@@ -6154,11 +6154,11 @@
    "wiki_key": "roadmap-snapshot/2026-08-03_v0.20.0-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.21.0 (2026-08-04) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.21.0 (2026-08-04) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-08-04_v0.21.0-release",
    "render": "doc+banner",
-   "render_hash": "7e8229f01770",
+   "render_hash": "a5ba583d03bb",
    "source": "docs/roadmap/2026-08-04_v0.21.0-release.md",
    "source_hash": "23c5c9ed4cca",
    "title": "Roadmap",
@@ -6166,11 +6166,11 @@
    "wiki_key": "roadmap-snapshot/2026-08-04_v0.21.0-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.22.0 (2026-08-05) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.22.0 (2026-08-05) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-08-05_v0.22.0-release",
    "render": "doc+banner",
-   "render_hash": "f3417540d1ec",
+   "render_hash": "fe3a43288b06",
    "source": "docs/roadmap/2026-08-05_v0.22.0-release.md",
    "source_hash": "ed909dc54c22",
    "title": "Roadmap",
@@ -6178,11 +6178,11 @@
    "wiki_key": "roadmap-snapshot/2026-08-05_v0.22.0-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.22.1 (2026-08-06) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.22.1 (2026-08-06) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-08-06_v0.22.1-release",
    "render": "doc+banner",
-   "render_hash": "d2a70487d30d",
+   "render_hash": "a67f88e4b451",
    "source": "docs/roadmap/2026-08-06_v0.22.1-release.md",
    "source_hash": "3d9b53cacafe",
    "title": "Roadmap",
@@ -6190,11 +6190,11 @@
    "wiki_key": "roadmap-snapshot/2026-08-06_v0.22.1-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.22.2 (2026-08-06) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.22.2 (2026-08-06) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-08-06_v0.22.2-release",
    "render": "doc+banner",
-   "render_hash": "c3b32d67de97",
+   "render_hash": "517a9e6e3ce7",
    "source": "docs/roadmap/2026-08-06_v0.22.2-release.md",
    "source_hash": "f49b33bb252c",
    "title": "Roadmap",
@@ -6202,11 +6202,11 @@
    "wiki_key": "roadmap-snapshot/2026-08-06_v0.22.2-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.23.0 (2026-08-07) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.23.0 (2026-08-07) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-08-07_v0.23.0-release",
    "render": "doc+banner",
-   "render_hash": "3d35dc51f4b6",
+   "render_hash": "5b0ed93ad351",
    "source": "docs/roadmap/2026-08-07_v0.23.0-release.md",
    "source_hash": "4edf01f9f7c2",
    "title": "Roadmap",
@@ -6214,11 +6214,11 @@
    "wiki_key": "roadmap-snapshot/2026-08-07_v0.23.0-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.24.3 (2026-08-18) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.24.3 (2026-08-18) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-08-18_v0.24.3-release",
    "render": "doc+banner",
-   "render_hash": "8dfea3aa186b",
+   "render_hash": "f1877af78e85",
    "source": "docs/roadmap/2026-08-18_v0.24.3-release.md",
    "source_hash": "18219005ba61",
    "title": "Roadmap",
@@ -6226,11 +6226,11 @@
    "wiki_key": "roadmap-snapshot/2026-08-18_v0.24.3-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.24.5 (2026-08-24) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.24.5 (2026-08-24) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-08-24_v0.24.5-release",
    "render": "doc+banner",
-   "render_hash": "cf64256f16f3",
+   "render_hash": "a07102e29652",
    "source": "docs/roadmap/2026-08-24_v0.24.5-release.md",
    "source_hash": "4a0bfab82c67",
    "title": "Roadmap",
@@ -6238,11 +6238,11 @@
    "wiki_key": "roadmap-snapshot/2026-08-24_v0.24.5-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.24.6 (2026-08-24) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.24.6 (2026-08-24) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-08-24_v0.24.6-release",
    "render": "doc+banner",
-   "render_hash": "ae7961b7c6a6",
+   "render_hash": "c34b016294d2",
    "source": "docs/roadmap/2026-08-24_v0.24.6-release.md",
    "source_hash": "e3ebba901dbe",
    "title": "Roadmap",
@@ -6250,11 +6250,11 @@
    "wiki_key": "roadmap-snapshot/2026-08-24_v0.24.6-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.24.7 (2026-08-25) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.24.7 (2026-08-25) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-08-25_v0.24.7-release",
    "render": "doc+banner",
-   "render_hash": "2a8985528f26",
+   "render_hash": "6d3e1dad986f",
    "source": "docs/roadmap/2026-08-25_v0.24.7-release.md",
    "source_hash": "c1ff549de53b",
    "title": "Roadmap",
@@ -6262,11 +6262,11 @@
    "wiki_key": "roadmap-snapshot/2026-08-25_v0.24.7-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.24.8 (2026-08-26) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.24.8 (2026-08-26) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-08-26_v0.24.8-release",
    "render": "doc+banner",
-   "render_hash": "f6b4ab914535",
+   "render_hash": "85ddbc08f3e3",
    "source": "docs/roadmap/2026-08-26_v0.24.8-release.md",
    "source_hash": "6cb30fa5c1ab",
    "title": "Roadmap",
@@ -6274,11 +6274,11 @@
    "wiki_key": "roadmap-snapshot/2026-08-26_v0.24.8-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.24.9 (2026-08-27) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.24.9 (2026-08-27) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-08-27_v0.24.9-release",
    "render": "doc+banner",
-   "render_hash": "729a901b9b0f",
+   "render_hash": "5c4499e5d3c9",
    "source": "docs/roadmap/2026-08-27_v0.24.9-release.md",
    "source_hash": "b3448b4e79bf",
    "title": "Roadmap",
@@ -6286,11 +6286,11 @@
    "wiki_key": "roadmap-snapshot/2026-08-27_v0.24.9-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.24.10 (2026-09-02) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.24.10 (2026-09-02) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-09-02_v0.24.10-release",
    "render": "doc+banner",
-   "render_hash": "3b1d5cd592b2",
+   "render_hash": "2ce3be966da2",
    "source": "docs/roadmap/2026-09-02_v0.24.10-release.md",
    "source_hash": "2fd6f996ef8f",
    "title": "Roadmap",
@@ -6298,11 +6298,11 @@
    "wiki_key": "roadmap-snapshot/2026-09-02_v0.24.10-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.24.11 (2026-09-19) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.24.11 (2026-09-19) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-09-19_v0.24.11-release",
    "render": "doc+banner",
-   "render_hash": "78858be0d22b",
+   "render_hash": "87275b3d230f",
    "source": "docs/roadmap/2026-09-19_v0.24.11-release.md",
    "source_hash": "8f7c622f76ad",
    "title": "Roadmap",
@@ -6310,11 +6310,11 @@
    "wiki_key": "roadmap-snapshot/2026-09-19_v0.24.11-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.24.12 (2026-09-19) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.24.12 (2026-09-19) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-09-19_v0.24.12-release",
    "render": "doc+banner",
-   "render_hash": "0d92a9cb01e0",
+   "render_hash": "604b3e7108ab",
    "source": "docs/roadmap/2026-09-19_v0.24.12-release.md",
    "source_hash": "45a18273e835",
    "title": "Roadmap",
@@ -6322,11 +6322,11 @@
    "wiki_key": "roadmap-snapshot/2026-09-19_v0.24.12-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.24.13 (2026-11-10) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.24.13 (2026-11-10) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-11-10_v0.24.13-release",
    "render": "doc+banner",
-   "render_hash": "4e774389e900",
+   "render_hash": "949af434c011",
    "source": "docs/roadmap/2026-11-10_v0.24.13-release.md",
    "source_hash": "e2a679ad96fb",
    "title": "Roadmap",
@@ -6334,11 +6334,11 @@
    "wiki_key": "roadmap-snapshot/2026-11-10_v0.24.13-release"
   },
   {
-   "banner": "> **Snapshot** (2026-07-18) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** (2026-07-18) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-07-18_v0.2-roadmap",
    "render": "doc+banner",
-   "render_hash": "dba7049d9e73",
+   "render_hash": "25526cf14589",
    "source": "docs/roadmap/2026-07-18_v0.2-roadmap.md",
    "source_hash": "a524da1552f6",
    "title": "Roadmap",
@@ -6346,11 +6346,11 @@
    "wiki_key": "roadmap/2026-07-18_v0.2-roadmap"
   },
   {
-   "banner": "> **Snapshot** of release v0.5.0 (2026-07-18) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.5.0 (2026-07-18) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-07-18_v0.5.0-release",
    "render": "doc+banner",
-   "render_hash": "b8727c05fad5",
+   "render_hash": "da14261c2845",
    "source": "docs/roadmap/2026-07-18_v0.5.0-release.md",
    "source_hash": "74f7be9f4225",
    "title": "Roadmap",
@@ -6358,11 +6358,11 @@
    "wiki_key": "roadmap/2026-07-18_v0.5.0-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.10.0 (2026-07-19) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.10.0 (2026-07-19) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-07-19_v0.10.0-release",
    "render": "doc+banner",
-   "render_hash": "c89822b3187f",
+   "render_hash": "5dd1b1c2d3f2",
    "source": "docs/roadmap/2026-07-19_v0.10.0-release.md",
    "source_hash": "db014858b3f4",
    "title": "Roadmap",
@@ -6370,11 +6370,11 @@
    "wiki_key": "roadmap/2026-07-19_v0.10.0-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.6.0 (2026-07-19) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.6.0 (2026-07-19) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-07-19_v0.6.0-release",
    "render": "doc+banner",
-   "render_hash": "82b47f863655",
+   "render_hash": "f009a0906968",
    "source": "docs/roadmap/2026-07-19_v0.6.0-release.md",
    "source_hash": "bd3aad1e3402",
    "title": "Roadmap",
@@ -6382,11 +6382,11 @@
    "wiki_key": "roadmap/2026-07-19_v0.6.0-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.7.0 (2026-07-19) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.7.0 (2026-07-19) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-07-19_v0.7.0-release",
    "render": "doc+banner",
-   "render_hash": "2953652757be",
+   "render_hash": "6ea942a6979a",
    "source": "docs/roadmap/2026-07-19_v0.7.0-release.md",
    "source_hash": "f0faa33fa9da",
    "title": "Roadmap",
@@ -6394,11 +6394,11 @@
    "wiki_key": "roadmap/2026-07-19_v0.7.0-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.8.0 (2026-07-19) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.8.0 (2026-07-19) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-07-19_v0.8.0-release",
    "render": "doc+banner",
-   "render_hash": "fcfc3a50e03d",
+   "render_hash": "4f39dea47cc2",
    "source": "docs/roadmap/2026-07-19_v0.8.0-release.md",
    "source_hash": "79a3ec287ce7",
    "title": "Roadmap",
@@ -6406,11 +6406,11 @@
    "wiki_key": "roadmap/2026-07-19_v0.8.0-release"
   },
   {
-   "banner": "> **Snapshot** of release v0.9.0 (2026-07-19) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.9.0 (2026-07-19) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-07-19_v0.9.0-release",
    "render": "doc+banner",
-   "render_hash": "cf9543fa9761",
+   "render_hash": "dcdbd6a65603",
    "source": "docs/roadmap/2026-07-19_v0.9.0-release.md",
    "source_hash": "b041db8d0571",
    "title": "Roadmap",
@@ -6418,11 +6418,11 @@
    "wiki_key": "roadmap/2026-07-19_v0.9.0-release"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "Worklog-Spec",
    "render": "doc+banner",
-   "render_hash": "89530f646ea5",
+   "render_hash": "7c7c10863b0e",
    "source": "docs/worklog-spec.md",
    "source_hash": "fed21a1dbfdc",
    "title": "Worklog: Visible-WIP Work Tracking Spec",
@@ -6430,11 +6430,11 @@
    "wiki_key": "spec"
   },
   {
-   "banner": "> **Current** \u2014 the latest timecard report. Reports freeze once published; corrections appear in later reports.",
+   "banner": "> **Current** : the latest timecard report. Reports freeze once published; corrections appear in later reports.",
    "frozen": true,
    "page_name": "Status-2026-07-18-timecard",
    "render": "doc+banner",
-   "render_hash": "3d19dcc1b087",
+   "render_hash": "b8576831e555",
    "source": "docs/status/2026-07-18-timecard.md",
    "source_hash": "985b9b85e956",
    "title": "Timecard \u2014 week of 14 July",
@@ -6442,11 +6442,11 @@
    "wiki_key": "status/2026-07-18-timecard"
   },
   {
-   "banner": "> **Archived** \u2014 corrections, if any, appear in later reports; do not act on this page.",
+   "banner": "> **Archived** : corrections, if any, appear in later reports; do not act on this page.",
    "frozen": true,
    "page_name": "Status-2026-07-18-weekly",
    "render": "doc+banner",
-   "render_hash": "e043f4a6cb6d",
+   "render_hash": "5f23db8322fa",
    "source": "docs/status/2026-07-18-weekly.md",
    "source_hash": "b6d5388a49ba",
    "title": "Weekly \u2014 WikiTicket SDD",
@@ -6454,11 +6454,11 @@
    "wiki_key": "status/2026-07-18-weekly"
   },
   {
-   "banner": "> **Current** \u2014 the latest daily report. Reports freeze once published; corrections appear in later reports.",
+   "banner": "> **Current** : the latest daily report. Reports freeze once published; corrections appear in later reports.",
    "frozen": true,
    "page_name": "Status-2026-07-19-daily",
    "render": "doc+banner",
-   "render_hash": "2d7452dd3015",
+   "render_hash": "1067c5489de5",
    "source": "docs/status/2026-07-19-daily.md",
    "source_hash": "069a8a91f90f",
    "title": "Daily status \u2014 2026-07-19",
@@ -6466,11 +6466,11 @@
    "wiki_key": "status/2026-07-19-daily"
   },
   {
-   "banner": "> **Current** \u2014 the latest weekly report. Reports freeze once published; corrections appear in later reports.",
+   "banner": "> **Current** : the latest weekly report. Reports freeze once published; corrections appear in later reports.",
    "frozen": true,
    "page_name": "Status-2026-08-06-weekly",
    "render": "doc+banner",
-   "render_hash": "97cc51e71462",
+   "render_hash": "c28468c84cc3",
    "source": "docs/status/2026-08-06-weekly.md",
    "source_hash": "e07d4763bb9b",
    "title": "status/2026-08-06-weekly",
@@ -6478,11 +6478,11 @@
    "wiki_key": "status/2026-08-06-weekly"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "User-Guide",
    "render": "doc+banner",
-   "render_hash": "e8aa7e19c3f1",
+   "render_hash": "c15e76d54b4e",
    "source": "docs/user_guide/user-guide.md",
    "source_hash": "4582ddb0a485",
    "title": "WikiTicket SDD \u2014 User Guide",

@@ -28,7 +28,8 @@ CANON = ["bin/wiki-ticket/worklog", "bin/wiki-ticket/fold.py", "bin/wiki-ticket/
          "bin/wiki-ticket/sync_dispatch.py", "bin/wiki-ticket/canonical.py", "bin/wiki-ticket/ia.py",
          "bin/wiki-ticket/ia_render.py", "bin/wiki-ticket/ia_graph.py", "bin/wiki-ticket/item_fields.py",
          "bin/wiki-ticket/wiki_flavor.py", "bin/wiki-ticket/session.py", "bin/wiki-ticket/changelog.py",
-         "bin/wiki-ticket/doc_verify.py", "bin/wiki-ticket/provenance.py",
+         "bin/wiki-ticket/doc_verify.py", "bin/wiki-ticket/checkpoint.py",
+         "bin/wiki-ticket/provenance.py",
          "bin/wiki-ticket/published.py", "bin/wiki-ticket/triggers.py",
          "hooks/pre-commit", "hooks/pre-merge-commit", "hooks/commit-msg"]
 

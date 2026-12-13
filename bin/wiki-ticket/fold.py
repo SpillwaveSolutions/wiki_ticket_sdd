@@ -350,6 +350,15 @@ def fold(paths: Iterable[str] = ("todo.jsonl", "done.jsonl")) -> FoldResult:
             item.pop("resolution", None)
             continue
 
+        if op == "checkpoint":
+            # Append. A later snapshot carries the list in its public state,
+            # and a checkpoint after that snapshot appends again. A set of
+            # the whole list would drop the other branch's entry.
+            record = ev.get("set") or {}
+            if record:
+                item.setdefault("checkpoint_history", []).append(record)
+            continue
+
         # update, link
         _apply_mutations(item, ev)
 
