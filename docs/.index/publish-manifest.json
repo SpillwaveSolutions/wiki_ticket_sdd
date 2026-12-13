@@ -25,7 +25,7 @@
    "frozen": false,
    "page_name": "Index-Releases",
    "render": "as-is",
-   "render_hash": "34d2d6141546",
+   "render_hash": "3285b7c86259",
    "source": "docs/.index/rendered/releases.md",
    "title": "Releases Index",
    "truth_state": "current",
@@ -5624,11 +5624,23 @@
    "wiki_key": "design/2026-11-10_v0.24.13-release"
   },
   {
-   "banner": "> **Current** : this is the living version; regenerated at 2026-12-13T01:20:00Z. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Snapshot** of release v0.24.14 (2026-12-13) : frozen record. The current version is [[Code-Walkthrough]].",
+   "frozen": true,
+   "page_name": "Design-Freeze-2026-12-13_v0.24.14-release",
+   "render": "doc+banner",
+   "render_hash": "cd046ce56c44",
+   "source": "docs/designs/2026-12-13_v0.24.14-release.md",
+   "source_hash": "65aeb586dea9",
+   "title": "Design freeze: v0.24.14",
+   "truth_state": "snapshot",
+   "wiki_key": "design/2026-12-13_v0.24.14-release"
+  },
+  {
+   "banner": "> **Current** : this is the living version; regenerated at 2026-12-13T01:19:56Z. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "Code-Walkthrough",
    "render": "doc+banner",
-   "render_hash": "e33257de6d8f",
+   "render_hash": "e57c06507508",
    "source": "docs/designs/current_code_walkthrough.md",
    "source_hash": "f51aeae558bc",
    "title": "Worklog \u2014 Code Walkthrough",
@@ -5636,11 +5648,11 @@
    "wiki_key": "design/current-code-walkthrough"
   },
   {
-   "banner": "> **Current** : this is the living version; regenerated at 2026-12-13T01:20:00Z. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version; regenerated at 2026-12-13T01:19:56Z. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "Design-Doc",
    "render": "doc+banner",
-   "render_hash": "ef4b2134920f",
+   "render_hash": "8800f848cf94",
    "source": "docs/designs/current_design_doc.md",
    "source_hash": "cef6da16c08c",
    "title": "Worklog \u2014 Software Design Document",
