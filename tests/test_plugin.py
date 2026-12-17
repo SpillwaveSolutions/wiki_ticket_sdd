@@ -540,7 +540,7 @@ class TestAzurePipelinesTemplate(unittest.TestCase):
         github = init.split("cat > .github/workflows/worklog.yml <<'EOF'", 1)[1].split("\nEOF\n", 1)[0]
         for cmd in ("WORKLOG_SKIP_BRANCH_GUARD=1 hooks/pre-commit",
                     "git rev-list --no-merges",
-                    'hooks/commit-msg /tmp/msg || { echo "commit $sha:"; cat /tmp/msg; exit 1; }'):
+                    'hooks/commit-msg --commit "$sha" || { echo "commit $sha:"; git log -1 --format=%B "$sha"; exit 1; }'):
             self.assertIn(cmd, azure, cmd)
             self.assertIn(cmd, github, cmd)
         self.assertIn("worklog-invariants", azure)

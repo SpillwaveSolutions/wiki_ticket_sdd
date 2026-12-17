@@ -288,9 +288,12 @@ then merge via PR); a real reconciliation merge (`git merge origin/main`) is
 exempt via `WORKLOG_MERGE_COMMIT`, set by `pre-merge-commit` before it
 exec's into `pre-commit`. A separate `commit-msg` hook requires every commit
 message to reference a worklog item (26-char Crockford ULID) or a ticket
-(`#123`) — merge commits are exempt. CI runs a PR-scoped step validating
-every commit message in the PR range, so a `--no-verify` local commit still
-gets caught before merge.
+(`#123`). Merge commits are exempt. So is a compaction commit authored by
+`worklog-bot` that only touches the work logs and generated docs: the
+nightly job has no work item to cite, and the subject line is not what
+decides it. CI runs a PR-scoped step validating every commit message in
+the PR range, so a `--no-verify` local commit still gets caught before
+merge.
 
 ### Merging: generated files stay out of the way
 

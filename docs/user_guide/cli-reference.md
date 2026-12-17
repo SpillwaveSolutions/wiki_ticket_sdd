@@ -1089,9 +1089,13 @@ worktree's own root. The session doctor accepts either form.
      non-commit invocations (`worklog doctor`, CI's `--no-verify` backstop)
      that would otherwise false-positive on `main`.
 - **`hooks/commit-msg`** — every commit message must reference a worklog
-  item (26-char Crockford ULID) or a ticket (`#123`); merge commits are
+  item (26-char Crockford ULID) or a ticket (`#123`). Merge commits are
   exempt (detected via `MERGE_HEAD`, reliably present by this point in the
-  sequence).
+  sequence). A compaction commit is also exempt when its author is
+  `worklog-bot` and every path is a work log (`.work/todo.jsonl`,
+  `.work/done.jsonl`, `.work/archive.jsonl`) or a file under `docs/`.
+  CI passes `--commit <sha>` so that decision sees the commit itself,
+  not the sentence in the subject.
 - **`hooks/pre-merge-commit`** — exec's into `pre-commit` with
   `WORKLOG_MERGE_COMMIT` set, so every check above runs and only the branch
   guard is exempted. Git does *not* run `pre-commit` for merge auto-commits,

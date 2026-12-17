@@ -514,6 +514,107 @@ class TestCommitMsgReference(unittest.TestCase):
         sb.write("x.txt", "1")
         sb.commit_all("fix: closes #42")  # must not raise
 
+    def _commit_as(self, sb, msg, email, name):
+        sb.git("add", "-A")
+        return sb.git("-c", f"user.email={email}", "-c", f"user.name={name}",
+                      "commit", "-q", "-m", msg, check=False)
+
+    def test_compaction_style_commit_passes_the_invariants_check(self):
+        """The nightly eviction commit cites no work item. The invariants
+        step (`hooks/commit-msg --commit <sha>`) accepts it because the
+        author is the compaction bot and the only path is the archive,
+        which is what PR #467 actually changes. The subject is the one
+        that used to fail: it contains neither a ULID nor a ticket."""
+        sb = make_sandbox(self)
+        sb.branch("chore/compact-1")
+        keep = ("01KYBD2HYJVNHX698WR1JD96YC", "01KYBD2HYKKC2G9NW4VA3RVC6G")
+        drop = ("01KYBD2HYKKZM22DFM16ZJXYFG", "01KYBD2HYK1AT1YCN3GW8Q3QQW")
+        sb.write(".work/archive.jsonl", self._archive(keep, drop))
+        seeded = self._commit_as(
+            sb, "seed the archive 01MA274P2MXZ7C5ABJ8113Q5X2",
+            "it@test.invalid", "integration-test")
+        self.assertEqual(seeded.returncode, 0, seeded.stdout + seeded.stderr)
+        sb.write(".work/archive.jsonl", self._archive(keep))
+        p = self._commit_as(sb, "chore(worklog): compact: evict to archive",
+                            "worklog-bot@users.noreply.github.com", "worklog-bot")
+        self.assertEqual(p.returncode, 0, p.stdout + p.stderr)
+        sha = sb.git("rev-parse", "HEAD").stdout.strip()
+        checked = sh(sb.dir, "hooks/commit-msg", "--commit", sha, check=False)
+        self.assertEqual(checked.returncode, 0, checked.stdout + checked.stderr)
+        self.assertNotIn("worklog item", checked.stderr)
+
+    def test_same_eviction_message_from_a_person_fails(self):
+        """Copying the bot's sentence is not a reference. A person's
+        commit, even one that only touches the archive, still needs a
+        work item or a ticket."""
+        sb = make_sandbox(self)
+        sb.branch("feature/not-a-bot")
+        keep = ("01KYBD2HYJVNHX698WR1JD96YC", "01KYBD2HYKKC2G9NW4VA3RVC6G")
+        drop = ("01KYBD2HYKKZM22DFM16ZJXYFG", "01KYBD2HYK1AT1YCN3GW8Q3QQW")
+        sb.write(".work/archive.jsonl", self._archive(keep, drop))
+        seeded = self._commit_as(
+            sb, "seed the archive 01MA274P2MXZ7C5ABJ8113Q5X2",
+            "it@test.invalid", "integration-test")
+        self.assertEqual(seeded.returncode, 0, seeded.stdout + seeded.stderr)
+        sb.write(".work/archive.jsonl", self._archive(keep))
+        blocked = self._commit_as(
+            sb, "chore(worklog): compact: evict to archive",
+            "it@test.invalid", "integration-test")
+        self.assertNotEqual(blocked.returncode, 0)
+        self.assertIn("worklog item", blocked.stdout + blocked.stderr)
+        sb.git("commit", "-q", "--no-verify", "-m",
+               "chore(worklog): compact: evict to archive")
+        sha = sb.git("rev-parse", "HEAD").stdout.strip()
+        checked = sh(sb.dir, "hooks/commit-msg", "--commit", sha, check=False)
+        self.assertNotEqual(checked.returncode, 0)
+        self.assertIn("worklog item", checked.stdout + checked.stderr)
+
+    def _archive(self, *events):
+        lines = []
+        for ev, item in events:
+            lines.append(json.dumps({
+                "ev": ev, "ts": "2026-07-25T00:00:00Z", "actor": "compactor",
+                "op": "snapshot", "item": item,
+                "set": {"level": "task", "kind": "bug", "title": "x",
+                        "status": "done"},
+            }))
+        return "\n".join(lines) + "\n"
+
+    def test_bot_generated_docs_commit_passes_the_invariants_check(self):
+        """Regenerating docs is the other half of a nightly commit, and
+        that commit uses the same no-citation subject."""
+        sb = make_sandbox(self)
+        sb.branch("chore/compact-docs")
+        sb.write("docs/generated.md", "regenerated\n")
+        p = self._commit_as(sb, "chore(worklog): compact: evict to archive",
+                            "worklog-bot@users.noreply.github.com", "worklog-bot")
+        self.assertEqual(p.returncode, 0, p.stdout + p.stderr)
+        sha = sb.git("rev-parse", "HEAD").stdout.strip()
+        checked = sh(sb.dir, "hooks/commit-msg", "--commit", sha, check=False)
+        self.assertEqual(checked.returncode, 0, checked.stdout + checked.stderr)
+
+    def test_bot_commit_that_touches_code_still_fails(self):
+        """Forging the bot address does not excuse a code change, locally
+        or when CI re-checks the commit."""
+        sb = make_sandbox(self)
+        sb.branch("feature/bot-code")
+        sb.write("bin/extra.py", "x = 1\n")
+        blocked = self._commit_as(
+            sb, "chore(worklog): compact: evict to archive",
+            "worklog-bot@users.noreply.github.com", "worklog-bot")
+        self.assertNotEqual(blocked.returncode, 0, blocked.stdout + blocked.stderr)
+        self.assertIn("worklog item", blocked.stdout + blocked.stderr)
+        sb.git("-c", "user.email=worklog-bot@users.noreply.github.com",
+               "-c", "user.name=worklog-bot",
+               "commit", "-q", "--no-verify", "-m",
+               "chore(worklog): compact: evict to archive")
+        sha = sb.git("rev-parse", "HEAD").stdout.strip()
+        self.assertEqual(sb.git("log", "-1", "--format=%ae").stdout.strip(),
+                         "worklog-bot@users.noreply.github.com")
+        checked = sh(sb.dir, "hooks/commit-msg", "--commit", sha, check=False)
+        self.assertNotEqual(checked.returncode, 0)
+        self.assertIn("worklog item", checked.stdout + checked.stderr)
+
     def test_merge_commit_message_exempt(self):
         """git's default "Merge branch 'x'" message carries no ULID/ticket
         -- this is the real-world shape of the incident's reconciliation
