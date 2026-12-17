@@ -2,6 +2,9 @@
 
 _The evidence chain: plan → item → ticket → code → release, forward and backward. Generated from `docs/.index/_graph.json`; do not edit._
 
+### Nightly compaction pulls fail the commit-message check
+`01MA274P2MXZ7C5ABJ8113Q5X2` · status: done
+
 ### Roadmap resolves archived prerequisites instead of reporting them as unknown open blockers
 `01M9NJ8H7NNGDQM4VBQ9PQSECZ` · status: done
 

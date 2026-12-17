@@ -36,6 +36,7 @@ class TestCompactCannotSkipInvariants(unittest.TestCase):
         checks come from the pull_request and push runs themselves."""
         self.assertIn("push:", self.worklog)
         self.assertIn("pull_request:", self.worklog)
+        self.assertIn('hooks/commit-msg --commit "$sha"', self.worklog)
         self.assertIn("workflow_dispatch", self.worklog)
         self.assertNotIn("workflow_run", self.worklog.split("jobs:", 1)[1])
         self.assertNotIn("workflows: [", self.worklog)

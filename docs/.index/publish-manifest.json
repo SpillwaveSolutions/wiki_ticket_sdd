@@ -1,5 +1,5 @@
 {
- "git_hash": "5964d42",
+ "git_hash": "53b4628",
  "pages": [
   {
    "frozen": false,
@@ -45,7 +45,7 @@
    "frozen": false,
    "page_name": "Index-Traceability",
    "render": "as-is",
-   "render_hash": "b59509072d5a",
+   "render_hash": "0696c347b5e1",
    "source": "docs/.index/rendered/traceability.md",
    "title": "Traceability Index",
    "truth_state": "current",
@@ -5072,6 +5072,16 @@
    "wiki_key": "item/01M9NJ8H7NNGDQM4VBQ9PQSECZ"
   },
   {
+   "frozen": false,
+   "page_name": "Ticket-01MA274P2MXZ7C5ABJ8113Q5X2",
+   "render": "as-is",
+   "render_hash": "e52411e23472",
+   "source": "docs/.index/rendered/tickets/01MA274P2MXZ7C5ABJ8113Q5X2.md",
+   "title": "Nightly compaction pulls fail the commit-message check",
+   "truth_state": "done",
+   "wiki_key": "item/01MA274P2MXZ7C5ABJ8113Q5X2"
+  },
+  {
    "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "ADR-0001-event-log-fold-union-merge",
@@ -5208,9 +5218,9 @@
    "frozen": false,
    "page_name": "CLI-Reference",
    "render": "doc+banner",
-   "render_hash": "c0dd47ab1aad",
+   "render_hash": "195c3ced43f1",
    "source": "docs/user_guide/cli-reference.md",
-   "source_hash": "0386de07caf4",
+   "source_hash": "aeb66e29ce1f",
    "title": "WikiTicket SDD \u2014 CLI Reference",
    "truth_state": "current",
    "wiki_key": "cli-reference"
@@ -5996,11 +6006,11 @@
    "wiki_key": "plugin-guide"
   },
   {
-   "banner": "> **Current** : this is the living version; regenerated at 2026-12-13T07:24:04Z. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version; regenerated at 2026-12-17T14:42:15Z. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "Roadmap",
    "render": "doc+banner",
-   "render_hash": "372342e9900c",
+   "render_hash": "d3ed2462b271",
    "source": "docs/roadmap.md",
    "source_hash": "e2a679ad96fb",
    "title": "Roadmap",
@@ -6528,9 +6538,9 @@
    "frozen": false,
    "page_name": "User-Guide",
    "render": "doc+banner",
-   "render_hash": "c15e76d54b4e",
+   "render_hash": "2428afc3ec91",
    "source": "docs/user_guide/user-guide.md",
-   "source_hash": "4582ddb0a485",
+   "source_hash": "e86a67f4c838",
    "title": "WikiTicket SDD \u2014 User Guide",
    "truth_state": "current",
    "wiki_key": "user-guide"

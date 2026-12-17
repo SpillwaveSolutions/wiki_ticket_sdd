@@ -315,8 +315,7 @@ steps:
   - script: |
       base="origin/${SYSTEM_PULLREQUEST_TARGETBRANCH#refs/heads/}"
       for sha in $(git rev-list --no-merges "$base..HEAD"); do
-        git log -1 --format=%B "$sha" > /tmp/msg
-        hooks/commit-msg /tmp/msg || { echo "commit $sha:"; cat /tmp/msg; exit 1; }
+        hooks/commit-msg --commit "$sha" || { echo "commit $sha:"; git log -1 --format=%B "$sha"; exit 1; }
       done
     displayName: commit messages reference a worklog item or ticket
     condition: eq(variables['Build.Reason'], 'PullRequest')
@@ -354,8 +353,7 @@ jobs:
         run: |
           base="${{ github.event.pull_request.base.sha }}"
           for sha in $(git rev-list --no-merges "$base..HEAD"); do
-            git log -1 --format=%B "$sha" > /tmp/msg
-            hooks/commit-msg /tmp/msg || { echo "commit $sha:"; cat /tmp/msg; exit 1; }
+            hooks/commit-msg --commit "$sha" || { echo "commit $sha:"; git log -1 --format=%B "$sha"; exit 1; }
           done
 EOF
   wrote+=(".github/workflows/worklog.yml")
