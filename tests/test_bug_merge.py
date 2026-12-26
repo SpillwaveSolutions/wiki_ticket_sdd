@@ -438,7 +438,7 @@ class TestASnapshotWithATimeThatIsTooLate(GitRepo):
         self.assertNotEqual(self._merge(self.trunk).returncode, 0)
 
     def test_a_snapshot_with_a_time_that_is_too_late_is_reported(self):
-        """Versions before 0.25.3 left such snapshots. The change is hidden,
+        """0.24.14 and older left such snapshots. The change is hidden,
         the merge check says so, and the rescue refuses."""
         self._fork_compact_merge(too_late="01A0015")
         self.assertEqual(

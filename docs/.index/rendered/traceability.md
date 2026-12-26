@@ -2,6 +2,9 @@
 
 _The evidence chain: plan → item → ticket → code → release, forward and backward. Generated from `docs/.index/_graph.json`; do not edit._
 
+### Two equal old copies of a conflict fold as one
+`01MASY697HWVTNK18FTY9SBT8C` · status: done
+
 ### The fold crashes on a conflict whose through is not text
 `01MASXP51NQKSDJ0EQ9R8TJ3P1` · status: todo
 

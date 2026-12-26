@@ -8001,6 +8001,11 @@
    "status": "todo",
    "title": "The fold crashes on a conflict whose through is not text"
   },
+  "item/01MASY697HWVTNK18FTY9SBT8C": {
+   "doc_type": "item",
+   "status": "done",
+   "title": "Two equal old copies of a conflict fold as one"
+  },
   "plan/2026-07-17_worklog-core_plan": {
    "doc_type": "plan",
    "source": "docs/plans/2026-07-17_worklog-core_plan.md",

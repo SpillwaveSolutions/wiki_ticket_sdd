@@ -212,7 +212,7 @@ class TestReopen(CompactBase):
                     write_log(self.todo, rows)
 
     def test_an_older_copy_of_a_conflict_counts_once(self):
-        """Before 0.25.3 the copy of an open conflict did not name its place."""
+        """0.24.14 and older wrote a copy that does not name its place."""
         conflict = {"field": "title", "local": "a", "remote": "b"}
         write_log(self.todo, [
             {"ev": "01J8X0M2QQ4T7N0B6V5C3D2%dXF" % n, "item": "I", "op": op,
@@ -229,27 +229,41 @@ class TestReopen(CompactBase):
         write_log(self.todo, rows + old)
         self.assertEqual(fold([self.todo]).items["I"]["_conflicts"], [conflict])
 
-    def test_two_equal_conflicts_in_a_log_from_main_stay_two(self):
-        """Its copies have no place, and `equal_before` counts the equal ones."""
+    def test_two_equal_copies_from_an_older_version_stay_two(self):
+        """0.24.14 wrote each equal conflict as a copy that names no place."""
         conflict = {"field": "title", "local": "a", "remote": "b"}
         start = {"ev": ulid.new(), "item": "I", "op": "create", "actor": "r",
                  "ts": "2025-01-01T00:00:00Z",
                  "set": {"title": "I", "status": "todo"}}
-
-        def copies(*counts):
-            return [dict(start, ev=ulid.new(), op="conflict", set=conflict,
-                         actor="compactor", equal_before=n) for n in counts]
-        for rows, left in ((copies(0, 1), 2), (copies(0, 1, 0, 1), 2),
-                           (copies(0, "x"), 1)):
-            write_log(self.todo, [start] + rows)
-            write_log(self.done, [])
-            with self.subTest(left=left, rows=len(rows)):
-                want = fold([self.todo]).items["I"]
-                self.assertEqual(want["_conflicts"], [conflict] * left)
+        copies = [dict(start, ev=ulid.new(), op="conflict", set=conflict,
+                       actor="compactor") for _ in range(2)]
+        write_log(self.todo, [start] + copies)
+        write_log(self.done, [])
+        want = fold([self.todo]).items["I"]
+        self.assertEqual(want["_conflicts"], [conflict] * 2)
+        for run in (1, 2):
+            with self.subTest(compactions=run):
                 compact(self.todo, self.done)
-                old = read_events(self.todo)
-                write_log(self.todo, old + rows)
                 self.assertEqual(fold([self.todo]).items["I"], want)
+                rows = read_events(self.todo)
+                write_log(self.todo, rows + copies)      # a merge brings them back
+                self.assertEqual(fold([self.todo]).items["I"], want)
+                write_log(self.todo, rows)
+
+    def test_an_older_copy_does_not_bring_back_a_cleared_conflict(self):
+        """A branch clears the conflict, and then the older copy merges back."""
+        conflict = {"field": "title", "local": "a", "remote": "b"}
+        start, seen = [{"ev": ulid.new(), "item": "I", "op": op, "actor": "r",
+                        "ts": "2025-01-01T00:00:00Z", "set": sets}
+                       for op, sets in (("create", {"title": "I", "status": "todo"}),
+                                        ("conflict", conflict))]
+        clear = dict(start, ev=ulid.new(), op="update", set={"title": "c"})
+        copy = dict(seen, ev=ulid.new(), actor="compactor")
+        write_log(self.todo, [start, seen])
+        write_log(self.done, [])
+        compact(self.todo, self.done)
+        write_log(self.todo, read_events(self.todo) + [clear, copy])
+        self.assertNotIn("_conflicts", fold([self.todo]).items["I"])
 
     def test_recompact_prunes_stale_done_snapshot(self):
         self.reopen_c()
