@@ -346,7 +346,9 @@ def fold(paths: Iterable[str] = ("todo.jsonl", "done.jsonl")) -> FoldResult:
             # A copy from 0.24.14 or older does not name its place, so a merge
             # can bring it back beside the copies of a later compaction. Those
             # hold every equal conflict, so it adds none. With no such copy it
-            # is the only record, and each one counts.
+            # is the only record, and each one counts. The match is exact: an
+            # old copy passes the watermark only when nothing changed the item
+            # after its compaction, so both copies hold the same conflict.
             if ev.get("actor") == "compactor":
                 if ev.get("through"):
                     placed.setdefault(iid, []).append(conflict)

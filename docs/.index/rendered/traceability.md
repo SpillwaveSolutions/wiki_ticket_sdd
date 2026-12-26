@@ -2,6 +2,9 @@
 
 _The evidence chain: plan → item → ticket → code → release, forward and backward. Generated from `docs/.index/_graph.json`; do not edit._
 
+### Two branches that each compact an item lose one branch's conflict
+`01MASYT471GSSK1JRVS4VWCZ7N` · status: todo
+
 ### Two equal old copies of a conflict fold as one
 `01MASY697HWVTNK18FTY9SBT8C` · status: done
 

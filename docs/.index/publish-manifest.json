@@ -1,5 +1,5 @@
 {
- "git_hash": "dbf9cc8",
+ "git_hash": "79a3a17",
  "pages": [
   {
    "frozen": false,
@@ -45,7 +45,7 @@
    "frozen": false,
    "page_name": "Index-Traceability",
    "render": "as-is",
-   "render_hash": "c0ee72e49d44",
+   "render_hash": "a41b212ad3a5",
    "source": "docs/.index/rendered/traceability.md",
    "title": "Traceability Index",
    "truth_state": "current",
@@ -5122,6 +5122,16 @@
    "wiki_key": "item/01MASY697HWVTNK18FTY9SBT8C"
   },
   {
+   "frozen": false,
+   "page_name": "Ticket-01MASYT471GSSK1JRVS4VWCZ7N",
+   "render": "as-is",
+   "render_hash": "9648b48051c2",
+   "source": "docs/.index/rendered/tickets/01MASYT471GSSK1JRVS4VWCZ7N.md",
+   "title": "Two branches that each compact an item lose one branch's conflict",
+   "truth_state": "open",
+   "wiki_key": "item/01MASYT471GSSK1JRVS4VWCZ7N"
+  },
+  {
    "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "ADR-0001-event-log-fold-union-merge",
@@ -6046,13 +6056,13 @@
    "wiki_key": "plugin-guide"
   },
   {
-   "banner": "> **Current** : this is the living version; regenerated at 2026-12-26T19:46:01Z. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version; regenerated at 2026-12-26T19:56:27Z. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "Roadmap",
    "render": "doc+banner",
-   "render_hash": "2fbede0c91e9",
+   "render_hash": "10ed8c2be570",
    "source": "docs/roadmap.md",
-   "source_hash": "6e8624cb68d7",
+   "source_hash": "1bab3d04c432",
    "title": "Roadmap",
    "truth_state": "current",
    "wiki_key": "roadmap"

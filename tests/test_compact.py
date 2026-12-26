@@ -241,9 +241,18 @@ class TestReopen(CompactBase):
         write_log(self.done, [])
         want = fold([self.todo]).items["I"]
         self.assertEqual(want["_conflicts"], [conflict] * 2)
+
+        def snapshot_id():
+            return [e["ev"] for e in read_events(self.todo)
+                    if e["op"] == "snapshot" and e["item"] == "I"]
         for run in (1, 2):
             with self.subTest(compactions=run):
+                # Another item changes, so the compaction rewrites the log.
+                write_log(self.todo, read_events(self.todo) + [
+                    dict(start, ev=ulid.new(), item="J%d" % run)])
+                before = snapshot_id()
                 compact(self.todo, self.done)
+                self.assertNotEqual(snapshot_id(), before)
                 self.assertEqual(fold([self.todo]).items["I"], want)
                 rows = read_events(self.todo)
                 write_log(self.todo, rows + copies)      # a merge brings them back
