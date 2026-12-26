@@ -7986,6 +7986,31 @@
    "status": "done",
    "title": "Nightly compaction pulls fail the commit-message check"
   },
+  "item/01MAST4DR8ECGK76GATMGRGNB3": {
+   "doc_type": "item",
+   "status": "done",
+   "title": "Compaction drops a branch's change to an open item after repeated compactions"
+  },
+  "item/01MASXP4Z77HMFZYWQQHB17035": {
+   "doc_type": "item",
+   "status": "done",
+   "title": "An old copy of an open conflict counts twice after the upgrade"
+  },
+  "item/01MASXP51NQKSDJ0EQ9R8TJ3P1": {
+   "doc_type": "item",
+   "status": "todo",
+   "title": "The fold crashes on a conflict whose through is not text"
+  },
+  "item/01MASY697HWVTNK18FTY9SBT8C": {
+   "doc_type": "item",
+   "status": "done",
+   "title": "Two equal old copies of a conflict fold as one"
+  },
+  "item/01MASYT471GSSK1JRVS4VWCZ7N": {
+   "doc_type": "item",
+   "status": "todo",
+   "title": "Two branches that each compact an item lose one branch's conflict"
+  },
   "plan/2026-07-17_worklog-core_plan": {
    "doc_type": "plan",
    "source": "docs/plans/2026-07-17_worklog-core_plan.md",
