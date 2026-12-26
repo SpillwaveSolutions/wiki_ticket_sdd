@@ -179,7 +179,10 @@ def dedupe_and_sort(events: List[Dict[str, Any]], result: FoldResult) -> List[Di
             result.deduped += 1
             continue
         seen[key] = ev
-    return sorted(seen.values(), key=position)
+    # Two snapshots can have folded up to one event. The later one also knows
+    # what the earlier one said. By `ev`, each copy of a conflict follows its
+    # own snapshot.
+    return sorted(seen.values(), key=lambda ev: (position(ev), ev["ev"]))
 
 
 def position(ev: Dict[str, Any]) -> Tuple[str, int]:
@@ -201,8 +204,12 @@ def position(ev: Dict[str, Any]) -> Tuple[str, int]:
     event, so the later event wins rather than being replaced. Legacy
     snapshots carry no `through` and fall back to their own `ev`, which is
     exactly how they sorted before.
+
+    A compaction also writes each open conflict of the item again. Such a copy
+    has the `through` of its snapshot and applies right after it, so a later
+    snapshot replaces both.
     """
-    if ev.get("op") == "snapshot" and ev.get("through"):
+    if ev.get("op") in ("snapshot", "conflict") and ev.get("through"):
         return (ev["through"], 0)
     return (ev["ev"], 1)
 

@@ -14,6 +14,7 @@ import sys
 import tempfile
 import time
 import unittest
+from unittest import mock
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "bin", "wiki-ticket"))
 import ulid  # noqa: E402
@@ -134,6 +135,81 @@ class TestReopen(CompactBase):
         self.assertEqual(c["title"], "c title")      # from the done snapshot
         self.assertEqual(c["priority"], "P1")
         self.assertNotIn("resolution", c)
+
+    def test_a_branch_s_change_survives_any_number_of_compactions(self):
+        """main compacts again and again while a branch waits. Its change to
+        an item is newer than anything main has for that item."""
+        start, real = 1790000000000, ulid.new
+
+        def event(ms, item, op, **sets):
+            return {"ev": real(start + ms), "item": item, "op": op,
+                    "actor": "r", "ts": "2026-09-21T00:00:00Z", "set": sets}
+
+        def append(*rows):
+            with open(self.todo, "a", encoding="utf-8") as fh:
+                fh.writelines(json.dumps(row) + "\n" for row in rows)
+        conflict = {"field": "title", "local": "a", "remote": "b"}
+        for change, want in ((event(3000, "I", "close", status="done"), "done"),
+                             (event(3000, "I", "update", status="blocked"),
+                              "blocked")):
+            write_log(self.todo, [
+                event(0, "I", "create", title="I", status="todo"),
+                event(1, "I", "conflict", **conflict),
+                event(2, "I", "conflict", **conflict)])
+            write_log(self.done, [])
+            last = ""
+            for n in range(1, 5):
+                append(event(n * 2000 - 500, "O%d" % n, "create", status="todo"))
+                with mock.patch.object(
+                        ulid, "new", lambda ms=None: real(start + n * 2000)):
+                    compact(self.todo, self.done)
+                with self.subTest(change=change["op"], compactions=n):
+                    with open(self.todo, encoding="utf-8") as fh:
+                        kept = fh.read()
+                    append(change)
+                    item = fold([self.todo, self.done]).items["I"]
+                    self.assertEqual(item["status"], want)
+                    self.assertEqual(item["_conflicts"], [conflict] * 2)
+                    # A merge can bring the lines of the last compaction back.
+                    append(*map(json.loads, last.splitlines()))
+                    self.assertEqual(fold([self.todo, self.done]).items["I"],
+                                     item)
+                    with open(self.todo, "w", encoding="utf-8") as fh:
+                        fh.write(kept)
+                last = kept
+
+    def test_a_compaction_does_not_change_what_a_branch_does_to_a_conflict(self):
+        """A branch that merges after the compaction clears the conflict, or
+        records an equal one, as it does without a compaction."""
+        start, real = 1790000000000, ulid.new
+        conflict = {"field": "title", "local": "a", "remote": "b"}
+
+        def event(ms, op, **sets):
+            return {"ev": real(start + ms), "item": "I", "op": op,
+                    "actor": "r", "ts": "2026-09-21T00:00:00Z", "set": sets}
+        base = [event(0, "create", title="I", status="todo"),
+                event(1, "conflict", **conflict)]
+        for change, left in ((event(1000, "update", title="c"), 0),
+                             (event(1000, "update", status="blocked"), 1),
+                             (event(1000, "conflict", **conflict), 2)):
+            write_log(self.todo, base + [change])
+            want = fold([self.todo]).items["I"]
+            self.assertEqual(len(want.get("_conflicts") or []), left)
+            write_log(self.todo, base)
+            write_log(self.done, [])
+            for n in range(1, 4):
+                other = dict(event(n * 2000 - 1, "create"), item="O%d" % n)
+                with open(self.todo, "a", encoding="utf-8") as fh:
+                    fh.write(json.dumps(other) + "\n")
+                with mock.patch.object(
+                        ulid, "new", lambda ms=None: real(start + n * 2000)):
+                    compact(self.todo, self.done)
+                with self.subTest(change=change["set"], compactions=n):
+                    rows = read_events(self.todo)
+                    write_log(self.todo, rows + [change])
+                    self.assertEqual(
+                        fold([self.todo, self.done]).items["I"], want)
+                    write_log(self.todo, rows)
 
     def test_recompact_prunes_stale_done_snapshot(self):
         self.reopen_c()

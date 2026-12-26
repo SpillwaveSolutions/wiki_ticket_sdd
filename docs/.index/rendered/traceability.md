@@ -2,6 +2,9 @@
 
 _The evidence chain: plan → item → ticket → code → release, forward and backward. Generated from `docs/.index/_graph.json`; do not edit._
 
+### Compaction drops a branch's change to an open item after repeated compactions
+`01MAST4DR8ECGK76GATMGRGNB3` · status: done
+
 ### Nightly compaction pulls fail the commit-message check
 `01MA274P2MXZ7C5ABJ8113Q5X2` · status: done
 

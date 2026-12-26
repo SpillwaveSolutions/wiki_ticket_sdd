@@ -33,7 +33,7 @@ import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ulid  # noqa: E402
-from fold import fold, CLOSED_STATUSES, external_owners  # noqa: E402
+from fold import fold, CLOSED_STATUSES, external_owners, position  # noqa: E402
 from render_roadmap import max_ev  # noqa: E402
 
 
@@ -73,7 +73,10 @@ def _item_events(item, through=None):
     """Snapshot plus any open conflicts, in fold order (snapshot, then conflicts)."""
     events = [_snapshot(item, through)]
     for c in item.get("_conflicts") or []:
-        events.append(_conflict_event(item, c))
+        copy = _conflict_event(item, c)
+        if through:
+            copy["through"] = through   # its place in the fold (fold.position)
+        events.append(copy)
     return events
 
 
@@ -407,9 +410,15 @@ def _compact_locked(todo_path, done_path, archive_path):
         for _line, e in _raw_lines(path):
             if e is None or e.get("op") == "compact":
                 continue
-            iid, ev = e.get("item"), e.get("ev")
-            if iid and ev and ev > per_item.get(iid, ""):
-                per_item[iid] = ev
+            if e.get("op") == "conflict" and e.get("actor") == "compactor":
+                continue  # a copy of a conflict that its snapshot covers
+            # A snapshot stands for the events it folded, not for the time it
+            # was written. Counting that time would drop a branch's change
+            # made between two compactions.
+            if e.get("item") and e.get("ev"):
+                stands_for = position(e)[0]
+                if stands_for > per_item.get(e["item"], ""):
+                    per_item[e["item"]] = stands_for
 
     open_items, closed_items = [], []                  # step 3: partition
     for item in sorted(before.items.values(), key=lambda i: i["id"]):

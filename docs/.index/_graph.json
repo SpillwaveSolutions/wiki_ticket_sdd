@@ -7986,6 +7986,11 @@
    "status": "done",
    "title": "Nightly compaction pulls fail the commit-message check"
   },
+  "item/01MAST4DR8ECGK76GATMGRGNB3": {
+   "doc_type": "item",
+   "status": "done",
+   "title": "Compaction drops a branch's change to an open item after repeated compactions"
+  },
   "plan/2026-07-17_worklog-core_plan": {
    "doc_type": "plan",
    "source": "docs/plans/2026-07-17_worklog-core_plan.md",

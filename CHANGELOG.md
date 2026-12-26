@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- **A branch's change to an item is no longer lost after repeated compaction.** Compaction took the time it wrote a snapshot as the time of the item's newest change. When main compacted twice after a branch changed an open item, the change counted as already folded, and the merged log ignored it. The line stays in the log until the next compaction, and in git history. Every version since 0.19 has this. Ported from harness-handoff 0.25.3 (SpillwaveSolutions/harness-handoff#248). An open item that an older version compacted twice keeps the wrong time in its snapshot until its branches merge; `compact.py --merge-check` reports a change that would be hidden.
+- **Compaction no longer changes what a branch does to an open conflict.** The copy that compaction writes now stands at its snapshot's place, so copies from two compactions count once.
+
 ## 0.24.14 — 2026-12-13
 
 - **`worklog checkpoint` validates and appends a checkpoint.** One next action or one blocker, a full artifact link and revision, and a baseline revision with its smoke check. Two next actions are refused with "name one next action or one blocker", a bare number such as "PR #5" with "give the full link", and a credential with "remove the secret". A refusal writes nothing. The fold appends the record to `checkpoint_history` with the time and the worker. The record has no transcript field. A blocker with no link is refused with "link the authoritative record". A next action by someone other than the claim holder is refused with "claim held by {holder}".
