@@ -1,5 +1,5 @@
 {
- "git_hash": "ed6be5f",
+ "git_hash": "f866829",
  "pages": [
   {
    "frozen": false,
@@ -45,7 +45,7 @@
    "frozen": false,
    "page_name": "Index-Traceability",
    "render": "as-is",
-   "render_hash": "cebad8389e2d",
+   "render_hash": "103efb5ba2db",
    "source": "docs/.index/rendered/traceability.md",
    "title": "Traceability Index",
    "truth_state": "current",
@@ -5092,6 +5092,26 @@
    "wiki_key": "item/01MAST4DR8ECGK76GATMGRGNB3"
   },
   {
+   "frozen": false,
+   "page_name": "Ticket-01MASXP4Z77HMFZYWQQHB17035",
+   "render": "as-is",
+   "render_hash": "adf00ed1a777",
+   "source": "docs/.index/rendered/tickets/01MASXP4Z77HMFZYWQQHB17035.md",
+   "title": "An old copy of an open conflict counts twice after the upgrade",
+   "truth_state": "done",
+   "wiki_key": "item/01MASXP4Z77HMFZYWQQHB17035"
+  },
+  {
+   "frozen": false,
+   "page_name": "Ticket-01MASXP51NQKSDJ0EQ9R8TJ3P1",
+   "render": "as-is",
+   "render_hash": "c6f685a614c2",
+   "source": "docs/.index/rendered/tickets/01MASXP51NQKSDJ0EQ9R8TJ3P1.md",
+   "title": "The fold crashes on a conflict whose through is not text",
+   "truth_state": "open",
+   "wiki_key": "item/01MASXP51NQKSDJ0EQ9R8TJ3P1"
+  },
+  {
    "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "ADR-0001-event-log-fold-union-merge",
@@ -6016,13 +6036,13 @@
    "wiki_key": "plugin-guide"
   },
   {
-   "banner": "> **Current** : this is the living version; regenerated at 2026-12-26T18:34:42Z. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version; regenerated at 2026-12-26T19:37:19Z. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "Roadmap",
    "render": "doc+banner",
-   "render_hash": "d1261eb24d83",
+   "render_hash": "a970513c8ddb",
    "source": "docs/roadmap.md",
-   "source_hash": "e2a679ad96fb",
+   "source_hash": "6e8624cb68d7",
    "title": "Roadmap",
    "truth_state": "current",
    "wiki_key": "roadmap"
@@ -6488,9 +6508,9 @@
    "frozen": false,
    "page_name": "Worklog-Spec",
    "render": "doc+banner",
-   "render_hash": "7c7c10863b0e",
+   "render_hash": "ca203fa34d58",
    "source": "docs/worklog-spec.md",
-   "source_hash": "fed21a1dbfdc",
+   "source_hash": "31ac11269bfb",
    "title": "Worklog: Visible-WIP Work Tracking Spec",
    "truth_state": "current",
    "wiki_key": "spec"

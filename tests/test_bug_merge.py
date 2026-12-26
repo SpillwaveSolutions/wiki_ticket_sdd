@@ -410,6 +410,44 @@ class TestRescueKeepsPerItemOrder(GitRepo):
                          "only the item that had to move should be re-issued")
 
 
+class TestASnapshotWithATimeThatIsTooLate(GitRepo):
+    """A branch changed an item that main compacted twice with an older version."""
+
+    WIRE_HOOKS = True
+
+    def _fork_compact_merge(self, *main, too_late=None):
+        """The branch writes event 10 of I1. Main writes `main`, and compacts.
+        `too_late` is the `through` that main's snapshot of I1 then gets."""
+        write_jsonl(self.todo, [ev(1, "I1", set={"status": "todo"})])
+        self._commit("seed")
+        self._checkout("feature", new=True)
+        append_jsonl(self.todo, [ev(10, "I1", op="update",
+                                    set={"status": "in_progress"})])
+        self._commit("branch starts I1")
+        self._checkout(self.trunk)
+        append_jsonl(self.todo, [ev(20, "I2", set={"status": "todo"}), *main])
+        self._commit("main goes on")
+        compact(self.todo, self.done)
+        with open(self.todo, encoding="utf-8") as fh:
+            rows = [json.loads(line) for line in fh]
+        write_jsonl(self.todo, [
+            dict(row, through=too_late) if too_late and row.get("item") == "I1"
+            else row for row in rows])
+        self._commit("nightly compaction")
+        self._checkout("feature")
+        self.assertNotEqual(self._merge(self.trunk).returncode, 0)
+
+    def test_a_snapshot_with_a_time_that_is_too_late_is_reported(self):
+        """Versions before 0.25.3 left such snapshots. The change is hidden,
+        the merge check says so, and the rescue refuses."""
+        self._fork_compact_merge(too_late="01A0015")
+        self.assertEqual(
+            fold([self.todo, self.done]).items["I1"]["status"], "todo")
+        self.assertIn("2 event(s)", check_resurrection(self.todo, self.done)[0])
+        with self.assertRaises(SystemExit):
+            merge_rescue(self.todo, self.done)
+
+
 class TestConflictMarkerGuard(GitRepo):
     """01KYZEC0C1: a merge that left conflict markers in a file committed
     cleanly, because commit-msg exempts merge commits and nothing parsed

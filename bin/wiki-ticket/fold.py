@@ -339,7 +339,17 @@ def fold(paths: Iterable[str] = ("todo.jsonl", "done.jsonl")) -> FoldResult:
         item = result.items[iid]
 
         if op == "conflict":
-            item.setdefault("_conflicts", []).append(ev.get("set") or {})
+            recorded = item.setdefault("_conflicts", [])
+            conflict = ev.get("set") or {}
+            # An older copy does not name its place, so a merge can bring it
+            # back beside the copy of a later compaction. `equal_before` says
+            # how many equal conflicts stood before it. The oldest lack that.
+            if ev.get("actor") == "compactor" and not ev.get("through"):
+                before = ev.get("equal_before")
+                if recorded.count(conflict) > (
+                        before if isinstance(before, int) else 0):
+                    continue
+            recorded.append(conflict)
             continue  # records disagreement; changes no state
 
         if op == "close":
