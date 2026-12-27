@@ -179,7 +179,10 @@ def dedupe_and_sort(events: List[Dict[str, Any]], result: FoldResult) -> List[Di
             result.deduped += 1
             continue
         seen[key] = ev
-    return sorted(seen.values(), key=position)
+    # Two snapshots can have folded up to one event. The later one also knows
+    # what the earlier one said. By `ev`, each copy of a conflict follows its
+    # own snapshot.
+    return sorted(seen.values(), key=lambda ev: (position(ev), ev["ev"]))
 
 
 def position(ev: Dict[str, Any]) -> Tuple[str, int]:
@@ -201,8 +204,12 @@ def position(ev: Dict[str, Any]) -> Tuple[str, int]:
     event, so the later event wins rather than being replaced. Legacy
     snapshots carry no `through` and fall back to their own `ev`, which is
     exactly how they sorted before.
+
+    A compaction also writes each open conflict of the item again. Such a copy
+    has the `through` of its snapshot and applies right after it, so a later
+    snapshot replaces both.
     """
-    if ev.get("op") == "snapshot" and ev.get("through"):
+    if ev.get("op") in ("snapshot", "conflict") and ev.get("through"):
         return (ev["through"], 0)
     return (ev["ev"], 1)
 
@@ -299,6 +306,8 @@ def fold(paths: Iterable[str] = ("todo.jsonl", "done.jsonl")) -> FoldResult:
     result = FoldResult()
     events = apply_watermark(dedupe_and_sort(read_lines(paths, result), result), result)
 
+    # item -> the conflicts that its latest snapshot carried over.
+    placed: Dict[str, List[Any]] = {}
     for ev in events:
         iid, op = ev["item"], ev["op"]
         known = iid in result.items
@@ -310,6 +319,7 @@ def fold(paths: Iterable[str] = ("todo.jsonl", "done.jsonl")) -> FoldResult:
             _apply_mutations(item, ev)
             _normalize_taxonomy(item, defaults=False)
             result.items[iid] = item
+            placed.pop(iid, None)
             continue
 
         if op == "create":
@@ -332,7 +342,19 @@ def fold(paths: Iterable[str] = ("todo.jsonl", "done.jsonl")) -> FoldResult:
         item = result.items[iid]
 
         if op == "conflict":
-            item.setdefault("_conflicts", []).append(ev.get("set") or {})
+            conflict = ev.get("set") or {}
+            # A copy from 0.24.14 or older does not name its place, so a merge
+            # can bring it back beside the copies of a later compaction. Those
+            # hold every equal conflict, so it adds none. With no such copy it
+            # is the only record, and each one counts. The match is exact: an
+            # old copy passes the watermark only when nothing changed the item
+            # after its compaction, so both copies hold the same conflict.
+            if ev.get("actor") == "compactor":
+                if ev.get("through"):
+                    placed.setdefault(iid, []).append(conflict)
+                elif conflict in placed.get(iid, ()):
+                    continue
+            item.setdefault("_conflicts", []).append(conflict)
             continue  # records disagreement; changes no state
 
         if op == "close":

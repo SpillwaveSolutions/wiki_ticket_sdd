@@ -1,5 +1,5 @@
 {
- "git_hash": "7e3f662",
+ "git_hash": "79a3a17",
  "pages": [
   {
    "frozen": false,
@@ -45,7 +45,7 @@
    "frozen": false,
    "page_name": "Index-Traceability",
    "render": "as-is",
-   "render_hash": "0696c347b5e1",
+   "render_hash": "a41b212ad3a5",
    "source": "docs/.index/rendered/traceability.md",
    "title": "Traceability Index",
    "truth_state": "current",
@@ -5082,6 +5082,56 @@
    "wiki_key": "item/01MA274P2MXZ7C5ABJ8113Q5X2"
   },
   {
+   "frozen": false,
+   "page_name": "Ticket-01MAST4DR8ECGK76GATMGRGNB3",
+   "render": "as-is",
+   "render_hash": "9c2dca2a4afc",
+   "source": "docs/.index/rendered/tickets/01MAST4DR8ECGK76GATMGRGNB3.md",
+   "title": "Compaction drops a branch's change to an open item after repeated compactions",
+   "truth_state": "done",
+   "wiki_key": "item/01MAST4DR8ECGK76GATMGRGNB3"
+  },
+  {
+   "frozen": false,
+   "page_name": "Ticket-01MASXP4Z77HMFZYWQQHB17035",
+   "render": "as-is",
+   "render_hash": "adf00ed1a777",
+   "source": "docs/.index/rendered/tickets/01MASXP4Z77HMFZYWQQHB17035.md",
+   "title": "An old copy of an open conflict counts twice after the upgrade",
+   "truth_state": "done",
+   "wiki_key": "item/01MASXP4Z77HMFZYWQQHB17035"
+  },
+  {
+   "frozen": false,
+   "page_name": "Ticket-01MASXP51NQKSDJ0EQ9R8TJ3P1",
+   "render": "as-is",
+   "render_hash": "c6f685a614c2",
+   "source": "docs/.index/rendered/tickets/01MASXP51NQKSDJ0EQ9R8TJ3P1.md",
+   "title": "The fold crashes on a conflict whose through is not text",
+   "truth_state": "open",
+   "wiki_key": "item/01MASXP51NQKSDJ0EQ9R8TJ3P1"
+  },
+  {
+   "frozen": false,
+   "page_name": "Ticket-01MASY697HWVTNK18FTY9SBT8C",
+   "render": "as-is",
+   "render_hash": "a24e723a48f8",
+   "source": "docs/.index/rendered/tickets/01MASY697HWVTNK18FTY9SBT8C.md",
+   "title": "Two equal old copies of a conflict fold as one",
+   "truth_state": "done",
+   "wiki_key": "item/01MASY697HWVTNK18FTY9SBT8C"
+  },
+  {
+   "frozen": false,
+   "page_name": "Ticket-01MASYT471GSSK1JRVS4VWCZ7N",
+   "render": "as-is",
+   "render_hash": "9648b48051c2",
+   "source": "docs/.index/rendered/tickets/01MASYT471GSSK1JRVS4VWCZ7N.md",
+   "title": "Two branches that each compact an item lose one branch's conflict",
+   "truth_state": "open",
+   "wiki_key": "item/01MASYT471GSSK1JRVS4VWCZ7N"
+  },
+  {
    "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "ADR-0001-event-log-fold-union-merge",
@@ -6006,13 +6056,13 @@
    "wiki_key": "plugin-guide"
   },
   {
-   "banner": "> **Current** : this is the living version; regenerated at 2026-12-18T07:22:00Z. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version; regenerated at 2026-12-26T19:56:27Z. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "Roadmap",
    "render": "doc+banner",
-   "render_hash": "792aed293bb0",
+   "render_hash": "10ed8c2be570",
    "source": "docs/roadmap.md",
-   "source_hash": "e2a679ad96fb",
+   "source_hash": "1bab3d04c432",
    "title": "Roadmap",
    "truth_state": "current",
    "wiki_key": "roadmap"
@@ -6478,9 +6528,9 @@
    "frozen": false,
    "page_name": "Worklog-Spec",
    "render": "doc+banner",
-   "render_hash": "7c7c10863b0e",
+   "render_hash": "4c1c05bd8896",
    "source": "docs/worklog-spec.md",
-   "source_hash": "fed21a1dbfdc",
+   "source_hash": "079b7189e818",
    "title": "Worklog: Visible-WIP Work Tracking Spec",
    "truth_state": "current",
    "wiki_key": "spec"

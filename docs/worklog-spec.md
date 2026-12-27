@@ -329,7 +329,7 @@ fold(lines) -> {item_id: item_state}
    with `_orphan: true`. Report; do not crash. This happens legitimately mid-rebase.
 ```
 
-**Ordering is by `ev` (ULID), not `ts`, with one exception:** a snapshot applies at its `through`. ULIDs are wall-clock derived, so a dev with a fast clock wins LWW ties. Accepted for v1 (see §16). `actor` and `ts` are on every event precisely so "why did my priority flip back?" is answerable by reading the log.
+**Ordering is by `ev` (ULID), not `ts`, with one exception:** a snapshot applies at its `through`, and so does the copy of an open conflict that a compaction writes with it. A copy from before that rule has no `through`; it applies at its own `ev`, and is ignored only when the item's latest snapshot has a copy of the same conflict that does have one. ULIDs are wall-clock derived, so a dev with a fast clock wins LWW ties. Accepted for v1 (see §16). `actor` and `ts` are on every event precisely so "why did my priority flip back?" is answerable by reading the log.
 
 **todo + done + archive fold together.** `fold(todo.jsonl + done.jsonl + archive.jsonl)` is the full history. Most commands that show an item (`worklog show`, `list --all`) use all three. The roadmap folds `todo.jsonl + done.jsonl` only (the working set). Most write-path commands only need `todo.jsonl`.
 

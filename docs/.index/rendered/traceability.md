@@ -2,6 +2,21 @@
 
 _The evidence chain: plan → item → ticket → code → release, forward and backward. Generated from `docs/.index/_graph.json`; do not edit._
 
+### Two branches that each compact an item lose one branch's conflict
+`01MASYT471GSSK1JRVS4VWCZ7N` · status: todo
+
+### Two equal old copies of a conflict fold as one
+`01MASY697HWVTNK18FTY9SBT8C` · status: done
+
+### The fold crashes on a conflict whose through is not text
+`01MASXP51NQKSDJ0EQ9R8TJ3P1` · status: todo
+
+### An old copy of an open conflict counts twice after the upgrade
+`01MASXP4Z77HMFZYWQQHB17035` · status: done
+
+### Compaction drops a branch's change to an open item after repeated compactions
+`01MAST4DR8ECGK76GATMGRGNB3` · status: done
+
 ### Nightly compaction pulls fail the commit-message check
 `01MA274P2MXZ7C5ABJ8113Q5X2` · status: done
 
